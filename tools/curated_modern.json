@@ -1,0 +1,1147 @@
+{
+  "entries": [
+    {
+      "am": "መተግበሪያ",
+      "tr": "metegberiya",
+      "category": "technology",
+      "frequency": 960,
+      "featured": true,
+      "labels": ["modern", "technology"],
+      "senses": [
+        {
+          "en": "application; app (software)",
+          "pos": "noun",
+          "labels": ["computing"],
+          "examples": [
+            {"am": "ይህች መተግበሪያ ያለ ኢንተርኔት ትሰራለች።", "en": "This app works without internet."}
+          ]
+        }
+      ],
+      "note": "The common word for a mobile or desktop app. Ethiopians also say አፕ (ap) in casual speech.",
+      "variants": ["አፕ", "አፕሊኬሽን"],
+      "forms": ["መተግበሪያዋ", "መተግበሪያዎች"],
+      "seeAlso": ["ሶፍትዌር", "ስልክ"]
+    },
+    {
+      "am": "ድረ-ገጽ",
+      "tr": "dire-gets",
+      "category": "technology",
+      "frequency": 900,
+      "labels": ["modern", "technology"],
+      "senses": [
+        {
+          "en": "website; web page",
+          "pos": "noun",
+          "labels": ["computing"],
+          "examples": [
+            {"am": "ድረ-ገጹን በስልኬ ከፈትኩት።", "en": "I opened the website on my phone."}
+          ]
+        }
+      ],
+      "variants": ["ዌብሳይት", "ድረ ገጽ"],
+      "forms": ["ድረ-ገጹ", "ድረ-ገጾች"],
+      "seeAlso": ["ኢንተርኔት", "ሊንክ"]
+    },
+    {
+      "am": "የይለፍ ቃል",
+      "tr": "yeylef qal",
+      "category": "technology",
+      "frequency": 880,
+      "labels": ["modern", "technology", "security"],
+      "senses": [
+        {
+          "en": "password",
+          "pos": "noun",
+          "labels": ["computing"],
+          "examples": [
+            {"am": "የይለፍ ቃልህን ለማንም አትንገር።", "en": "Don't tell your password to anyone. (to a man)"}
+          ]
+        }
+      ],
+      "variants": ["ፓስዎርድ"],
+      "forms": ["የይለፍ ቃሌ", "የይለፍ ቃሎች"],
+      "seeAlso": ["መለያ", "ደህንነት"]
+    },
+    {
+      "am": "ሰው ሰራሽ አስተውሎት",
+      "tr": "sew serash astewilot",
+      "category": "technology",
+      "frequency": 860,
+      "featured": true,
+      "labels": ["modern", "technology"],
+      "senses": [
+        {
+          "en": "artificial intelligence (AI)",
+          "pos": "noun",
+          "labels": ["computing"],
+          "examples": [
+            {"am": "ሰው ሰራሽ አስተውሎት ቋንቋን መማር ይችላል።", "en": "Artificial intelligence can learn language."}
+          ]
+        }
+      ],
+      "note": "A descriptive Amharic term used in the Ethiopian AI and research community. The English loan አርቲፊሻል ኢንተለጀንስ is also heard in media.",
+      "variants": ["አርቲፊሻል ኢንተለጀንስ", "ኤአይ"],
+      "seeAlso": ["አልጎሪዝም", "ሮቦት"]
+    },
+    {
+      "am": "አልጎሪዝም",
+      "tr": "algorizm",
+      "category": "technology",
+      "frequency": 760,
+      "labels": ["modern", "technology"],
+      "senses": [
+        {
+          "en": "algorithm",
+          "pos": "noun",
+          "labels": ["computing", "mathematics"],
+          "examples": [
+            {"am": "ይህ አልጎሪዝም ፈጣን ነው።", "en": "This algorithm is fast."}
+          ]
+        }
+      ],
+      "variants": ["አልጎሪዝም (ስልተ አሰራር)"],
+      "seeAlso": ["ኮድ", "ፕሮግራም"]
+    },
+    {
+      "am": "ዳታ",
+      "tr": "data",
+      "category": "technology",
+      "frequency": 900,
+      "labels": ["modern", "technology", "loanword"],
+      "senses": [
+        {
+          "en": "data",
+          "pos": "noun",
+          "labels": ["computing"],
+          "examples": [
+            {"am": "ዳታው በደመና ውስጥ ተቀምጧል።", "en": "The data is stored in the cloud."}
+          ]
+        }
+      ],
+      "note": "A common borrowing in technology and business. The everyday Amharic word for information is መረጃ.",
+      "variants": ["ደታ"],
+      "seeAlso": ["መረጃ", "ደመና"]
+    },
+    {
+      "am": "መረጃ",
+      "tr": "mereja",
+      "category": "technology",
+      "frequency": 1040,
+      "labels": ["core", "modern"],
+      "senses": [
+        {
+          "en": "information; data",
+          "pos": "noun",
+          "examples": [
+            {"am": "ትክክለኛ መረጃ መስጠት ወሳኝ ነው።", "en": "Giving accurate information is crucial."}
+          ]
+        }
+      ],
+      "forms": ["መረጃው", "መረጃዎች"],
+      "seeAlso": ["ዳታ", "ዜና"]
+    },
+    {
+      "am": "ኢንተርኔት",
+      "tr": "internet",
+      "category": "technology",
+      "frequency": 980,
+      "labels": ["modern", "technology", "loanword"],
+      "senses": [
+        {
+          "en": "internet",
+          "pos": "noun",
+          "labels": ["computing"],
+          "examples": [
+            {"am": "ኢንተርኔቱ በጣም ቀርፋፋ ነው።", "en": "The internet is very slow."}
+          ]
+        }
+      ],
+      "variants": ["ኢንተርነት"],
+      "seeAlso": ["ዋይፋይ", "ድረ-ገጽ"]
+    },
+    {
+      "am": "ኮምፒውተር",
+      "tr": "kompyuter",
+      "category": "technology",
+      "frequency": 960,
+      "labels": ["modern", "technology", "loanword"],
+      "senses": [
+        {
+          "en": "computer",
+          "pos": "noun",
+          "labels": ["computing"],
+          "examples": [
+            {"am": "ኮምፒውተሬ አዲስ ነው።", "en": "My computer is new."}
+          ]
+        }
+      ],
+      "variants": ["ኮምፒዩተር", "ኮምፑተር"],
+      "forms": ["ኮምፒውተሬ", "ኮምፒውተሮች"],
+      "seeAlso": ["ሶፍትዌር", "ሃርድዌር", "ላፕቶፕ"]
+    },
+    {
+      "am": "ሶፍትዌር",
+      "tr": "softwer",
+      "category": "technology",
+      "frequency": 860,
+      "labels": ["modern", "technology", "loanword"],
+      "senses": [
+        {
+          "en": "software",
+          "pos": "noun",
+          "labels": ["computing"]
+        }
+      ],
+      "seeAlso": ["ሃርድዌር", "መተግበሪያ", "ኮድ"]
+    },
+    {
+      "am": "ሃርድዌር",
+      "tr": "hardwer",
+      "category": "technology",
+      "frequency": 780,
+      "labels": ["modern", "technology", "loanword"],
+      "senses": [
+        {
+          "en": "hardware",
+          "pos": "noun",
+          "labels": ["computing"]
+        }
+      ],
+      "variants": ["ሐርድዌር"],
+      "seeAlso": ["ሶፍትዌር", "ኮምፒውተር"]
+    },
+    {
+      "am": "ስልክ",
+      "tr": "silik",
+      "category": "technology",
+      "frequency": 1160,
+      "featured": true,
+      "labels": ["core", "technology"],
+      "senses": [
+        {
+          "en": "telephone; phone",
+          "pos": "noun",
+          "examples": [
+            {"am": "ስልኬ ተሰበረ።", "en": "My phone broke."}
+          ]
+        },
+        {
+          "en": "call; phone conversation",
+          "pos": "noun",
+          "labels": ["colloquial"]
+        }
+      ],
+      "forms": ["ስልኬ", "ስልክህ", "ስልኮች"],
+      "seeAlso": ["ተንቀሳቃሽ ስልክ", "መልእክት"]
+    },
+    {
+      "am": "ተንቀሳቃሽ ስልክ",
+      "tr": "tenqesaqash silik",
+      "category": "technology",
+      "frequency": 880,
+      "labels": ["modern", "technology"],
+      "senses": [
+        {
+          "en": "mobile phone; cell phone",
+          "pos": "noun",
+          "examples": [
+            {"am": "ተንቀሳቃሽ ስልክ ገዛሁ።", "en": "I bought a mobile phone."}
+          ]
+        }
+      ],
+      "variants": ["ሞባይል ስልክ", "ሞባይል"],
+      "seeAlso": ["ስልክ", "ስማርት ስልክ"]
+    },
+    {
+      "am": "ስማርት ስልክ",
+      "tr": "smart silik",
+      "category": "technology",
+      "frequency": 840,
+      "labels": ["modern", "technology", "loanword"],
+      "senses": [
+        {
+          "en": "smartphone",
+          "pos": "noun"
+        }
+      ],
+      "seeAlso": ["ተንቀሳቃሽ ስልክ"]
+    },
+    {
+      "am": "ላፕቶፕ",
+      "tr": "laptop",
+      "category": "technology",
+      "frequency": 780,
+      "labels": ["modern", "technology", "loanword"],
+      "senses": [
+        {
+          "en": "laptop",
+          "pos": "noun"
+        }
+      ]
+    },
+    {
+      "am": "ታብሌት",
+      "tr": "tablet",
+      "category": "technology",
+      "frequency": 700,
+      "labels": ["modern", "technology", "loanword"],
+      "senses": [
+        {
+          "en": "tablet computer",
+          "pos": "noun"
+        }
+      ]
+    },
+    {
+      "am": "ስክሪን",
+      "tr": "skrin",
+      "category": "technology",
+      "frequency": 780,
+      "labels": ["modern", "technology", "loanword"],
+      "senses": [
+        {
+          "en": "screen",
+          "pos": "noun"
+        }
+      ],
+      "variants": ["ማሳያ"],
+      "seeAlso": ["ስልክ"]
+    },
+    {
+      "am": "ማሳያ",
+      "tr": "masaya",
+      "category": "technology",
+      "frequency": 720,
+      "labels": ["modern", "technology"],
+      "senses": [
+        {
+          "en": "display; screen; monitor",
+          "pos": "noun"
+        }
+      ],
+      "seeAlso": ["ስክሪን", "ኮምፒውተር"]
+    },
+    {
+      "am": "ኪቦርድ",
+      "tr": "kibord",
+      "category": "technology",
+      "frequency": 700,
+      "labels": ["modern", "technology", "loanword"],
+      "senses": [
+        {
+          "en": "keyboard",
+          "pos": "noun"
+        }
+      ],
+      "variants": ["የቁልፍ ሰሌዳ"],
+      "seeAlso": ["ኮምፒውተር"]
+    },
+    {
+      "am": "የቁልፍ ሰሌዳ",
+      "tr": "yequlf seleda",
+      "category": "technology",
+      "frequency": 620,
+      "labels": ["modern", "technology"],
+      "senses": [
+        {
+          "en": "keyboard; keypad",
+          "pos": "noun"
+        }
+      ],
+      "variants": ["ኪቦርድ"]
+    },
+    {
+      "am": "ዋይፋይ",
+      "tr": "wayfay",
+      "category": "technology",
+      "frequency": 820,
+      "labels": ["modern", "technology", "loanword"],
+      "senses": [
+        {
+          "en": "Wi-Fi",
+          "pos": "noun",
+          "examples": [
+            {"am": "ዋይፋዩ እየሰራ አይደለም።", "en": "The Wi-Fi is not working."}
+          ]
+        }
+      ],
+      "variants": ["ዋይ ፋይ"]
+    },
+    {
+      "am": "ብሉቱዝ",
+      "tr": "blutuz",
+      "category": "technology",
+      "frequency": 660,
+      "labels": ["modern", "technology", "loanword"],
+      "senses": [
+        {
+          "en": "Bluetooth",
+          "pos": "noun"
+        }
+      ]
+    },
+    {
+      "am": "ካሜራ",
+      "tr": "kamera",
+      "category": "technology",
+      "frequency": 760,
+      "labels": ["modern", "technology", "loanword"],
+      "senses": [
+        {
+          "en": "camera",
+          "pos": "noun"
+        }
+      ]
+    },
+    {
+      "am": "ፎቶ",
+      "tr": "foto",
+      "category": "technology",
+      "frequency": 860,
+      "labels": ["modern", "loanword"],
+      "senses": [
+        {
+          "en": "photo; photograph",
+          "pos": "noun"
+        }
+      ],
+      "variants": ["ፎቶግራፍ"],
+      "seeAlso": ["ምስል", "ካሜራ"]
+    },
+    {
+      "am": "ቪዲዮ",
+      "tr": "vidiyo",
+      "category": "technology",
+      "frequency": 880,
+      "labels": ["modern", "loanword"],
+      "senses": [
+        {
+          "en": "video",
+          "pos": "noun",
+          "examples": [
+            {"am": "ቪዲዮውን በስልኬ ተመለከትኩ።", "en": "I watched the video on my phone."}
+          ]
+        }
+      ],
+      "variants": ["ቪድዮ"],
+      "seeAlso": ["ፎቶ", "ፊልም"]
+    },
+    {
+      "am": "ፌስቡክ",
+      "tr": "fesbuk",
+      "category": "technology",
+      "frequency": 840,
+      "labels": ["modern", "social-media", "loanword"],
+      "senses": [
+        {
+          "en": "Facebook",
+          "pos": "proper noun",
+          "examples": [
+            {"am": "ፌስቡክ ላይ ፎቶ አጋራሁ።", "en": "I shared a photo on Facebook."}
+          ]
+        }
+      ],
+      "seeAlso": ["ማህበራዊ ሚዲያ"]
+    },
+    {
+      "am": "ቲክቶክ",
+      "tr": "tiktok",
+      "category": "technology",
+      "frequency": 760,
+      "labels": ["modern", "social-media", "loanword"],
+      "senses": [
+        {
+          "en": "TikTok",
+          "pos": "proper noun"
+        }
+      ],
+      "seeAlso": ["ማህበራዊ ሚዲያ"]
+    },
+    {
+      "am": "ቴሌግራም",
+      "tr": "telegraam",
+      "category": "technology",
+      "frequency": 800,
+      "labels": ["modern", "social-media", "loanword"],
+      "senses": [
+        {
+          "en": "Telegram",
+          "pos": "proper noun"
+        }
+      ],
+      "seeAlso": ["ቴሌግራፍ", "መልእክት"]
+    },
+    {
+      "am": "ማህበራዊ ሚዲያ",
+      "tr": "mahberawi midiya",
+      "category": "technology",
+      "frequency": 840,
+      "labels": ["modern", "social-media"],
+      "senses": [
+        {
+          "en": "social media",
+          "pos": "noun",
+          "examples": [
+            {"am": "ማህበራዊ ሚዲያ በህብረተሰቡ ዘንድ ተወዳጅ ነው።", "en": "Social media is popular among society."}
+          ]
+        }
+      ],
+      "variants": ["ማኅበራዊ ሚዲያ", "ሶሻል ሚዲያ"],
+      "seeAlso": ["ፌስቡክ", "ቲክቶክ", "ሚዲያ"]
+    },
+    {
+      "am": "መልእክት",
+      "tr": "mel'ikt",
+      "category": "technology",
+      "frequency": 1000,
+      "labels": ["core"],
+      "senses": [
+        {
+          "en": "message",
+          "pos": "noun",
+          "examples": [
+            {"am": "አዲስ መልእክት ደርሶኛል።", "en": "A new message has reached me."}
+          ]
+        }
+      ],
+      "forms": ["መልእክቴ", "መልእክቱ", "መልእክቶች"],
+      "seeAlso": ["ኢሜይል", "ስልክ"]
+    },
+    {
+      "am": "ኢሜይል",
+      "tr": "imeyl",
+      "category": "technology",
+      "frequency": 780,
+      "labels": ["modern", "technology", "loanword"],
+      "senses": [
+        {
+          "en": "email",
+          "pos": "noun"
+        }
+      ],
+      "variants": ["ኢሜል"],
+      "seeAlso": ["መልእክት"]
+    },
+    {
+      "am": "ፋይል",
+      "tr": "fayl",
+      "category": "technology",
+      "frequency": 720,
+      "labels": ["modern", "technology", "loanword"],
+      "senses": [
+        {
+          "en": "file (computing)",
+          "pos": "noun"
+        }
+      ]
+    },
+    {
+      "am": "ፎልደር",
+      "tr": "folder",
+      "category": "technology",
+      "frequency": 660,
+      "labels": ["modern", "technology", "loanword"],
+      "senses": [
+        {
+          "en": "folder (computing)",
+          "pos": "noun"
+        }
+      ]
+    },
+    {
+      "am": "ሰነድ",
+      "tr": "sened",
+      "category": "technology",
+      "frequency": 760,
+      "labels": ["modern"],
+      "senses": [
+        {
+          "en": "document",
+          "pos": "noun"
+        }
+      ],
+      "seeAlso": ["ፋይል", "መጽሐፍ"]
+    },
+    {
+      "am": "ፒዲኤፍ",
+      "tr": "pidief",
+      "category": "technology",
+      "frequency": 620,
+      "labels": ["modern", "technology", "loanword"],
+      "senses": [
+        {
+          "en": "PDF",
+          "pos": "noun"
+        }
+      ]
+    },
+    {
+      "am": "ሊንክ",
+      "tr": "link",
+      "category": "technology",
+      "frequency": 700,
+      "labels": ["modern", "technology", "loanword"],
+      "senses": [
+        {
+          "en": "link (computing)",
+          "pos": "noun"
+        }
+      ],
+      "variants": ["አገናኝ"],
+      "seeAlso": ["ድረ-ገጽ"]
+    },
+    {
+      "am": "ዳውንሎድ",
+      "tr": "dawnlod",
+      "category": "technology",
+      "frequency": 680,
+      "labels": ["modern", "technology", "loanword"],
+      "senses": [
+        {
+          "en": "download",
+          "pos": "noun"
+        },
+        {
+          "en": "to download",
+          "pos": "verb",
+          "labels": ["colloquial"]
+        }
+      ],
+      "variants": ["ማውረድ"],
+      "seeAlso": ["አፕሎድ"]
+    },
+    {
+      "am": "አፕሎድ",
+      "tr": "aplod",
+      "category": "technology",
+      "frequency": 620,
+      "labels": ["modern", "technology", "loanword"],
+      "senses": [
+        {
+          "en": "upload",
+          "pos": "noun"
+        }
+      ],
+      "variants": ["መጫን"],
+      "seeAlso": ["ዳውንሎድ"]
+    },
+    {
+      "am": "ኦንላይን",
+      "tr": "onlayn",
+      "category": "technology",
+      "frequency": 740,
+      "labels": ["modern", "technology", "loanword"],
+      "senses": [
+        {
+          "en": "online",
+          "pos": "adjective"
+        }
+      ],
+      "seeAlso": ["ኦፍላይን", "ኢንተርኔት"]
+    },
+    {
+      "am": "ኦፍላይን",
+      "tr": "oflayn",
+      "category": "technology",
+      "frequency": 720,
+      "labels": ["modern", "technology", "loanword"],
+      "senses": [
+        {
+          "en": "offline",
+          "pos": "adjective"
+        }
+      ],
+      "seeAlso": ["ኦንላይን"]
+    },
+    {
+      "am": "ዲጂታል",
+      "tr": "dijital",
+      "category": "technology",
+      "frequency": 720,
+      "labels": ["modern", "technology", "loanword"],
+      "senses": [
+        {
+          "en": "digital",
+          "pos": "adjective"
+        }
+      ]
+    },
+    {
+      "am": "ተጠቃሚ",
+      "tr": "tet'aqami",
+      "category": "technology",
+      "frequency": 820,
+      "labels": ["modern"],
+      "senses": [
+        {
+          "en": "user",
+          "pos": "noun"
+        }
+      ],
+      "forms": ["ተጠቃሚው", "ተጠቃሚዎች"],
+      "seeAlso": ["መለያ", "አካውንት"]
+    },
+    {
+      "am": "መለያ",
+      "tr": "meleya",
+      "category": "technology",
+      "frequency": 780,
+      "labels": ["modern"],
+      "senses": [
+        {
+          "en": "account; identifier; username",
+          "pos": "noun",
+          "labels": ["computing"]
+        }
+      ],
+      "variants": ["አካውንት", "አካውንት"],
+      "forms": ["መለያዬ", "መለያዎች"],
+      "seeAlso": ["የይለፍ ቃል", "ተጠቃሚ"]
+    },
+    {
+      "am": "አካውንት",
+      "tr": "akaunt",
+      "category": "technology",
+      "frequency": 760,
+      "labels": ["modern", "loanword"],
+      "senses": [
+        {
+          "en": "account (online or financial)",
+          "pos": "noun"
+        }
+      ],
+      "variants": ["መለያ"],
+      "seeAlso": ["መለያ", "ባንክ"]
+    },
+    {
+      "am": "ፕሮፋይል",
+      "tr": "profil",
+      "category": "technology",
+      "frequency": 640,
+      "labels": ["modern", "social-media", "loanword"],
+      "senses": [
+        {
+          "en": "profile (online)",
+          "pos": "noun"
+        }
+      ],
+      "variants": ["የግል ገጽ"],
+      "seeAlso": ["መለያ"]
+    },
+    {
+      "am": "ማሳወቂያ",
+      "tr": "masaweqiya",
+      "category": "technology",
+      "frequency": 700,
+      "labels": ["modern"],
+      "senses": [
+        {
+          "en": "notification; alert",
+          "pos": "noun"
+        }
+      ],
+      "forms": ["ማሳወቂያዎች"],
+      "seeAlso": ["መልእክት"]
+    },
+    {
+      "am": "ስሪት",
+      "tr": "sirit",
+      "category": "technology",
+      "frequency": 620,
+      "labels": ["modern"],
+      "senses": [
+        {
+          "en": "version",
+          "pos": "noun"
+        }
+      ]
+    },
+    {
+      "am": "ማሻሻያ",
+      "tr": "mashashaya",
+      "category": "technology",
+      "frequency": 660,
+      "labels": ["modern"],
+      "senses": [
+        {
+          "en": "improvement; update; reform",
+          "pos": "noun"
+        }
+      ],
+      "seeAlso": ["ለውጥ", "ስሪት"]
+    },
+    {
+      "am": "ስህተት",
+      "tr": "sihtet",
+      "category": "technology",
+      "frequency": 880,
+      "labels": ["core"],
+      "senses": [
+        {
+          "en": "error; mistake",
+          "pos": "noun"
+        }
+      ],
+      "variants": ["ስሕተት"],
+      "forms": ["ስህተቴ", "ስህተቶች"],
+      "seeAlso": ["መፍትሄ", "ችግር"]
+    },
+    {
+      "am": "ኮድ",
+      "tr": "kod",
+      "category": "technology",
+      "frequency": 700,
+      "labels": ["modern", "technology", "loanword"],
+      "senses": [
+        {
+          "en": "code (programming; secret code)",
+          "pos": "noun"
+        }
+      ],
+      "variants": ["ኮድ መስመር"],
+      "seeAlso": ["ፕሮግራም", "ሶፍትዌር"]
+    },
+    {
+      "am": "ፕሮግራም",
+      "tr": "program",
+      "category": "technology",
+      "frequency": 780,
+      "labels": ["core"],
+      "senses": [
+        {
+          "en": "program; programme",
+          "pos": "noun"
+        },
+        {
+          "en": "broadcast program",
+          "pos": "noun",
+          "labels": ["media"]
+        }
+      ],
+      "seeAlso": ["ኮድ", "ሶፍትዌር"]
+    },
+    {
+      "am": "ሮቦት",
+      "tr": "robot",
+      "category": "technology",
+      "frequency": 680,
+      "labels": ["modern", "technology", "loanword"],
+      "senses": [
+        {
+          "en": "robot",
+          "pos": "noun"
+        }
+      ],
+      "seeAlso": ["ሰው ሰራሽ አስተውሎት"]
+    },
+    {
+      "am": "ደመና",
+      "tr": "demena",
+      "category": "nature",
+      "frequency": 820,
+      "labels": ["core"],
+      "senses": [
+        {
+          "en": "cloud (weather)",
+          "pos": "noun"
+        },
+        {
+          "en": "cloud (computing)",
+          "pos": "noun",
+          "labels": ["computing"],
+          "examples": [
+            {"am": "ዳታው በደመና ውስጥ ተቀምጧል።", "en": "The data is stored in the cloud."}
+          ]
+        }
+      ],
+      "forms": ["ደመናው", "ደመናዎች"],
+      "seeAlso": ["ዝናብ", "ዳታ"]
+    },
+    {
+      "am": "አውታረ መረብ",
+      "tr": "awtare mereb",
+      "category": "technology",
+      "frequency": 640,
+      "labels": ["modern", "technology"],
+      "senses": [
+        {
+          "en": "network",
+          "pos": "noun"
+        }
+      ],
+      "variants": ["ኔትወርክ"],
+      "seeAlso": ["ኢንተርኔት"]
+    },
+    {
+      "am": "አገልግሎት",
+      "tr": "agelgilot",
+      "category": "business",
+      "frequency": 820,
+      "labels": ["core"],
+      "senses": [
+        {
+          "en": "service",
+          "pos": "noun"
+        }
+      ],
+      "forms": ["አገልግሎቴ", "አገልግሎቶች"],
+      "seeAlso": ["ተጠቃሚ"]
+    },
+    {
+      "am": "ቅንብር",
+      "tr": "qinbir",
+      "category": "technology",
+      "frequency": 620,
+      "labels": ["modern"],
+      "senses": [
+        {
+          "en": "setting; configuration",
+          "pos": "noun"
+        }
+      ],
+      "forms": ["ቅንብሮች"],
+      "seeAlso": ["አማራጭ"]
+    },
+    {
+      "am": "ፍለጋ",
+      "tr": "filega",
+      "category": "technology",
+      "frequency": 680,
+      "labels": ["modern"],
+      "senses": [
+        {
+          "en": "search",
+          "pos": "noun"
+        }
+      ],
+      "seeAlso": ["መፈለግ", "ጥያቄ"]
+    },
+    {
+      "am": "ማስታወሻ",
+      "tr": "mastawesha",
+      "category": "everyday",
+      "frequency": 760,
+      "labels": ["core"],
+      "senses": [
+        {
+          "en": "note; reminder; memo",
+          "pos": "noun"
+        }
+      ],
+      "forms": ["ማስታወሻዬ", "ማስታወሻዎች"],
+      "seeAlso": ["ትውስታ"]
+    },
+    {
+      "am": "ተወዳጅ",
+      "tr": "tewedaj",
+      "category": "everyday",
+      "frequency": 660,
+      "labels": ["modern"],
+      "senses": [
+        {
+          "en": "favorite; popular",
+          "pos": "adjective"
+        }
+      ],
+      "seeAlso": ["ውድ"]
+    },
+    {
+      "am": "ታሪክ",
+      "tr": "tarik",
+      "category": "education",
+      "frequency": 940,
+      "labels": ["core"],
+      "senses": [
+        {
+          "en": "history",
+          "pos": "noun"
+        },
+        {
+          "en": "story",
+          "pos": "noun"
+        }
+      ],
+      "forms": ["ታሪኬ", "ታሪኩ", "ታሪኮች"],
+      "seeAlso": ["ዜና", "መጽሐፍ"]
+    },
+    {
+      "am": "ላይክ",
+      "tr": "layk",
+      "category": "slang",
+      "frequency": 560,
+      "labels": ["colloquial", "social-media", "loanword"],
+      "senses": [
+        {
+          "en": "like (on social media)",
+          "pos": "noun",
+          "labels": ["colloquial"]
+        }
+      ],
+      "seeAlso": ["ማህበራዊ ሚዲያ"]
+    },
+    {
+      "am": "ፎሎወር",
+      "tr": "folower",
+      "category": "slang",
+      "frequency": 520,
+      "labels": ["colloquial", "social-media", "loanword"],
+      "senses": [
+        {
+          "en": "follower (on social media)",
+          "pos": "noun",
+          "labels": ["colloquial"]
+        }
+      ],
+      "variants": ["ተከታይ"],
+      "seeAlso": ["ማህበራዊ ሚዲያ"]
+    },
+    {
+      "am": "ክሊክ",
+      "tr": "klik",
+      "category": "technology",
+      "frequency": 560,
+      "labels": ["colloquial", "technology", "loanword"],
+      "senses": [
+        {
+          "en": "click",
+          "pos": "noun",
+          "labels": ["computing"]
+        }
+      ]
+    },
+    {
+      "am": "መግቢያ",
+      "tr": "megbiya",
+      "category": "technology",
+      "frequency": 680,
+      "labels": ["modern"],
+      "senses": [
+        {
+          "en": "entrance",
+          "pos": "noun"
+        },
+        {
+          "en": "login; sign-in",
+          "pos": "noun",
+          "labels": ["computing"]
+        }
+      ],
+      "seeAlso": ["መውጫ", "የይለፍ ቃል"]
+    },
+    {
+      "am": "መውጫ",
+      "tr": "mewcha",
+      "category": "technology",
+      "frequency": 640,
+      "labels": ["modern"],
+      "senses": [
+        {
+          "en": "exit",
+          "pos": "noun"
+        },
+        {
+          "en": "logout; sign-out",
+          "pos": "noun",
+          "labels": ["computing"]
+        }
+      ],
+      "seeAlso": ["መግቢያ"]
+    },
+    {
+      "am": "የተጠቃሚ ስም",
+      "tr": "yetet'aqami sim",
+      "category": "technology",
+      "frequency": 560,
+      "labels": ["modern", "technology"],
+      "senses": [
+        {
+          "en": "username",
+          "pos": "noun"
+        }
+      ],
+      "seeAlso": ["መለያ", "የይለፍ ቃል"]
+    },
+    {
+      "am": "ግላዊነት",
+      "tr": "gilawinet",
+      "category": "technology",
+      "frequency": 620,
+      "labels": ["modern"],
+      "senses": [
+        {
+          "en": "privacy",
+          "pos": "noun"
+        }
+      ],
+      "seeAlso": ["ደህንነት"]
+    },
+    {
+      "am": "ደህንነት",
+      "tr": "dehinet",
+      "category": "technology",
+      "frequency": 820,
+      "labels": ["core"],
+      "senses": [
+        {
+          "en": "security; safety",
+          "pos": "noun"
+        }
+      ],
+      "variants": ["ድህንነት"],
+      "seeAlso": ["ግላዊነት", "ሰላም"]
+    },
+    {
+      "am": "ባትሪ",
+      "tr": "bateri",
+      "category": "technology",
+      "frequency": 620,
+      "labels": ["modern", "technology", "loanword"],
+      "senses": [
+        {
+          "en": "battery",
+          "pos": "noun"
+        }
+      ]
+    },
+    {
+      "am": "ቻርጀር",
+      "tr": "charjer",
+      "category": "technology",
+      "frequency": 560,
+      "labels": ["modern", "technology", "loanword"],
+      "senses": [
+        {
+          "en": "charger",
+          "pos": "noun"
+        }
+      ]
+    },
+    {
+      "am": "ሲም ካርድ",
+      "tr": "sim kard",
+      "category": "technology",
+      "frequency": 580,
+      "labels": ["modern", "technology", "loanword"],
+      "senses": [
+        {
+          "en": "SIM card",
+          "pos": "noun"
+        }
+      ]
+    },
+    {
+      "am": "ዳታ ፓኬጅ",
+      "tr": "data pakij",
+      "category": "technology",
+      "frequency": 520,
+      "labels": ["modern", "technology", "loanword"],
+      "senses": [
+        {
+          "en": "data package; data bundle",
+          "pos": "noun"
+        }
+      ],
+      "seeAlso": ["ዳታ", "ስልክ"]
+    }
+  ]
+}

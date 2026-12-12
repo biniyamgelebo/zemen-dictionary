@@ -1,0 +1,3249 @@
+{
+  "entries": [
+    {
+      "am": "ሰላም",
+      "tr": "selam",
+      "category": "greetings",
+      "frequency": 1200,
+      "featured": true,
+      "labels": [
+        "core",
+        "everyday"
+      ],
+      "senses": [
+        {
+          "en": "hello; hi",
+          "pos": "interjection",
+          "labels": [
+            "everyday"
+          ],
+          "examples": [
+            {
+              "am": "ሰላም! እንደምን ነህ?",
+              "en": "Hello! How are you? (to a man)"
+            }
+          ]
+        },
+        {
+          "en": "peace",
+          "pos": "noun",
+          "examples": [
+            {
+              "am": "በአገሪቱ ሰላም ሰፈነ።",
+              "en": "Peace prevailed in the country."
+            }
+          ]
+        }
+      ],
+      "note": "The everyday greeting and the word for peace. Use it at any time of day; it is friendly rather than formal.",
+      "variants": [
+        "ሰላም ነው?"
+      ],
+      "forms": [
+        "ሰላም ነው?"
+      ],
+      "seeAlso": [
+        "እንደምን አደሩ",
+        "ደህና ሁን"
+      ]
+    },
+    {
+      "am": "እንደምን አደሩ",
+      "tr": "endemin aderu",
+      "category": "greetings",
+      "frequency": 1150,
+      "featured": true,
+      "labels": [
+        "core",
+        "greetings",
+        "polite"
+      ],
+      "senses": [
+        {
+          "en": "good morning (to several people or politely)",
+          "pos": "phrase",
+          "labels": [
+            "polite"
+          ],
+          "examples": [
+            {
+              "am": "እንደምን አደሩ? ጤናዎ ደህና ነው?",
+              "en": "Good morning. Are you well?"
+            }
+          ]
+        }
+      ],
+      "note": "To one man say እንደምን አደርክ (endemin aderk); to one woman, እንደምን አደርሽ (endemin adersh). The plural form is also the respectful form.",
+      "variants": [
+        "እንደምን አደርክ",
+        "እንደምን አደርሽ"
+      ],
+      "forms": [
+        "እንደምን አደርክ",
+        "እንደምን አደርሽ"
+      ],
+      "seeAlso": [
+        "ሰላም"
+      ]
+    },
+    {
+      "am": "እንደምን ዋሉ",
+      "tr": "endemin walu",
+      "category": "greetings",
+      "frequency": 1080,
+      "labels": [
+        "core",
+        "greetings",
+        "polite"
+      ],
+      "senses": [
+        {
+          "en": "good afternoon (to several people or politely)",
+          "pos": "phrase",
+          "labels": [
+            "polite"
+          ]
+        }
+      ],
+      "note": "To one man: እንደምን ዋልክ (endemin walk). To one woman: እንደምን ዋልሽ (endemin walsh).",
+      "variants": [
+        "እንደምን ዋልክ",
+        "እንደምን ዋልሽ"
+      ],
+      "forms": [
+        "እንደምን ዋልክ",
+        "እንደምን ዋልሽ"
+      ]
+    },
+    {
+      "am": "እንደምን አመሹ",
+      "tr": "endemin ameshu",
+      "category": "greetings",
+      "frequency": 1060,
+      "labels": [
+        "core",
+        "greetings",
+        "polite"
+      ],
+      "senses": [
+        {
+          "en": "good evening (to several people or politely)",
+          "pos": "phrase",
+          "labels": [
+            "polite"
+          ]
+        }
+      ],
+      "note": "The simplest all-purpose greeting is ሰላም. Use እንደምን አመሹ in the evening, especially with elders or a group.",
+      "seeAlso": [
+        "እንደምን አደሩ",
+        "ሰላም"
+      ]
+    },
+    {
+      "am": "ደህና ሁን",
+      "tr": "dehna hun",
+      "category": "greetings",
+      "frequency": 1050,
+      "labels": [
+        "core",
+        "greetings"
+      ],
+      "senses": [
+        {
+          "en": "goodbye; stay well (to a man)",
+          "pos": "phrase",
+          "examples": [
+            {
+              "am": "ደህና ሁን! ነገ እንገናኝ።",
+              "en": "Goodbye! See you tomorrow."
+            }
+          ]
+        }
+      ],
+      "note": "To a woman: ደህና ሁኚ (dehna huni). To several people or politely: ደህና ሁኑ (dehna hunu). When you are the one leaving, say ደህና ሁኑ.",
+      "variants": [
+        "ደህና ሁኚ",
+        "ደህና ሁኑ"
+      ],
+      "forms": [
+        "ደህና ሁኚ",
+        "ደህና ሁኑ"
+      ],
+      "seeAlso": [
+        "ሰላም"
+      ]
+    },
+    {
+      "am": "እንኳን ደህና መጣህ",
+      "tr": "enkuan dehna metah",
+      "category": "greetings",
+      "frequency": 1040,
+      "labels": [
+        "core",
+        "greetings"
+      ],
+      "senses": [
+        {
+          "en": "welcome (to a man)",
+          "pos": "phrase",
+          "examples": [
+            {
+              "am": "እንኳን ደህና መጣህ! ቤቱ ይህ ነው።",
+              "en": "Welcome! This is the house."
+            }
+          ]
+        }
+      ],
+      "note": "To a woman: እንኳን ደህና መጣሽ (enkuan dehna metash). To several people or politely: እንኳን ደህና መጣችሁ (enkuan dehna metachihu).",
+      "variants": [
+        "እንኳን ደህና መጣሽ",
+        "እንኳን ደህና መጣችሁ"
+      ],
+      "forms": [
+        "እንኳን ደህና መጣሽ",
+        "እንኳን ደህና መጣችሁ"
+      ]
+    },
+    {
+      "am": "እባክህ",
+      "tr": "ebakih",
+      "category": "greetings",
+      "frequency": 1040,
+      "labels": [
+        "core",
+        "polite"
+      ],
+      "senses": [
+        {
+          "en": "please (to a man)",
+          "pos": "interjection",
+          "labels": [
+            "polite"
+          ],
+          "examples": [
+            {
+              "am": "እባክህ፣ አንድ ብርጭቆ ውሃ ስጠኝ።",
+              "en": "Please, give me a glass of water."
+            }
+          ]
+        }
+      ],
+      "note": "To a woman: እባክሽ (ebakish). To several people or politely: እባካችሁ (ebakachihu).",
+      "variants": [
+        "እባክሽ",
+        "እባካችሁ"
+      ],
+      "forms": [
+        "እባክሽ",
+        "እባካችሁ"
+      ]
+    },
+    {
+      "am": "አመሰግናለሁ",
+      "tr": "ameseginalehu",
+      "category": "greetings",
+      "frequency": 1100,
+      "featured": true,
+      "labels": [
+        "core",
+        "polite"
+      ],
+      "senses": [
+        {
+          "en": "thank you; I thank you",
+          "pos": "phrase",
+          "labels": [
+            "polite"
+          ],
+          "examples": [
+            {
+              "am": "ስለ እርዳታህ አመሰግናለሁ።",
+              "en": "Thank you for your help. (said by a man)"
+            }
+          ]
+        }
+      ],
+      "note": "A woman says አመሰግናለሁ too; the verb form does not change for a female speaker in the present tense. A very common response is አይመስገንም (aymesgenim), ‘don’t mention it’.",
+      "variants": [
+        "አመሰግናለሁ።"
+      ],
+      "forms": [
+        "አመሰግናለሁ",
+        "አመሰገንኩ",
+        "እናመሰግናለን"
+      ],
+      "seeAlso": [
+        "አመሰገነ",
+        "እባክህ"
+      ]
+    },
+    {
+      "am": "አመሰገነ",
+      "tr": "amesegene",
+      "category": "greetings",
+      "frequency": 820,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "to thank",
+          "pos": "verb",
+          "examples": [
+            {
+              "am": "ዳኛውን አመሰገነው።",
+              "en": "He thanked the judge."
+            }
+          ]
+        }
+      ],
+      "forms": [
+        "አመሰገነ",
+        "አመሰግናለሁ",
+        "እናመሰግናለን",
+        "አመሰገንኩ"
+      ],
+      "seeAlso": [
+        "አመሰግናለሁ"
+      ]
+    },
+    {
+      "am": "አይዞህ",
+      "tr": "ayzoh",
+      "category": "greetings",
+      "frequency": 990,
+      "labels": [
+        "colloquial"
+      ],
+      "senses": [
+        {
+          "en": "don't worry; never mind (to a man)",
+          "pos": "interjection",
+          "labels": [
+            "colloquial"
+          ],
+          "examples": [
+            {
+              "am": "አይዞህ፣ ጊዜ አለን።",
+              "en": "Don't worry, we have time."
+            }
+          ]
+        }
+      ],
+      "note": "Friendly and informal. To a woman: አይዞሽ (ayzosh). To several people: አይዞአችሁ (ayzoachihu).",
+      "variants": [
+        "አይዞሽ",
+        "አይዞአችሁ"
+      ],
+      "forms": [
+        "አይዞሽ",
+        "አይዞአችሁ"
+      ]
+    },
+    {
+      "am": "አዎ",
+      "tr": "awo",
+      "category": "greetings",
+      "frequency": 1300,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "yes",
+          "pos": "interjection",
+          "examples": [
+            {
+              "am": "አዎ፣ ተረዳሁ።",
+              "en": "Yes, I understood."
+            }
+          ]
+        }
+      ],
+      "note": "In casual speech, አዎ is often shortened or softened. The negative answer is አይደለም (no, it is not).",
+      "seeAlso": [
+        "አይደለም"
+      ]
+    },
+    {
+      "am": "አይደለም",
+      "tr": "aydelem",
+      "category": "greetings",
+      "frequency": 1200,
+      "labels": [
+        "core",
+        "grammar"
+      ],
+      "senses": [
+        {
+          "en": "no; it is not",
+          "pos": "phrase",
+          "examples": [
+            {
+              "am": "ይህ የእኔ መጽሐፍ አይደለም።",
+              "en": "This is not my book."
+            }
+          ]
+        }
+      ],
+      "note": "A general negative answer and the negative copula for ‘he/it is not’. The form changes with the subject, e.g. አይደለችም (she is not), አይደሉም (they are not, polite).",
+      "forms": [
+        "አይደለችም",
+        "አይደሉም"
+      ],
+      "seeAlso": [
+        "ነው",
+        "ናት"
+      ]
+    },
+    {
+      "am": "እሺ",
+      "tr": "eshi",
+      "category": "greetings",
+      "frequency": 1250,
+      "labels": [
+        "core",
+        "colloquial"
+      ],
+      "senses": [
+        {
+          "en": "okay; all right; yes",
+          "pos": "interjection",
+          "labels": [
+            "colloquial"
+          ],
+          "examples": [
+            {
+              "am": "እሺ፣ ነገ እንገናኝ።",
+              "en": "Okay, see you tomorrow."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "am": "ነይ",
+      "tr": "ney",
+      "category": "greetings",
+      "frequency": 880,
+      "labels": [
+        "colloquial"
+      ],
+      "senses": [
+        {
+          "en": "come!; come on (to a man)",
+          "pos": "interjection",
+          "labels": [
+            "colloquial"
+          ],
+          "examples": [
+            {
+              "am": "ነይ፣ ቡና እንጠጣ።",
+              "en": "Come on, let's drink coffee."
+            }
+          ]
+        }
+      ],
+      "note": "A friendly imperative. To a woman, ነዪ (neyi); to several people, ኑ (nu).",
+      "variants": [
+        "ነዪ",
+        "ኑ"
+      ],
+      "forms": [
+        "ነዪ",
+        "ኑ"
+      ]
+    },
+    {
+      "am": "ጎበዝ",
+      "tr": "gobez",
+      "category": "slang",
+      "frequency": 900,
+      "labels": [
+        "colloquial",
+        "praise"
+      ],
+      "senses": [
+        {
+          "en": "clever; capable; well done!",
+          "pos": "adjective",
+          "labels": [
+            "colloquial"
+          ],
+          "examples": [
+            {
+              "am": "ጎበዝ! ፈተናውን አለፍክ።",
+              "en": "Well done! You passed the exam."
+            }
+          ]
+        }
+      ],
+      "note": "Common as praise for a job well done. It describes a capable, sharp person and is not insulting.",
+      "seeAlso": [
+        "ብልህ"
+      ]
+    },
+    {
+      "am": "ነኝ",
+      "tr": "negn",
+      "category": "grammar",
+      "frequency": 1400,
+      "labels": [
+        "core",
+        "grammar"
+      ],
+      "senses": [
+        {
+          "en": "I am",
+          "pos": "verb",
+          "gloss": "present-tense copula, used after a noun or adjective",
+          "examples": [
+            {
+              "am": "እኔ ተማሪ ነኝ።",
+              "en": "I am a student."
+            }
+          ]
+        }
+      ],
+      "note": "Amharic does not need a separate word for ‘am’ before ነኝ. The other copulas are ነህ (you, m.), ነሽ (you, f.), ነው (he/it), ናት (she/it), ነን (we), ናችሁ (you, pl.), ናቸው (they).",
+      "seeAlso": [
+        "ነው",
+        "ናት"
+      ]
+    },
+    {
+      "am": "ነህ",
+      "tr": "neh",
+      "category": "grammar",
+      "frequency": 1280,
+      "labels": [
+        "core",
+        "grammar"
+      ],
+      "senses": [
+        {
+          "en": "you are (to a man)",
+          "pos": "verb",
+          "examples": [
+            {
+              "am": "አንተ አዲስ ተማሪ ነህ።",
+              "en": "You are a new student."
+            }
+          ]
+        }
+      ],
+      "forms": [
+        "ነሽ",
+        "ናችሁ"
+      ],
+      "seeAlso": [
+        "ነኝ"
+      ]
+    },
+    {
+      "am": "ነሽ",
+      "tr": "nesh",
+      "category": "grammar",
+      "frequency": 1260,
+      "labels": [
+        "core",
+        "grammar"
+      ],
+      "senses": [
+        {
+          "en": "you are (to a woman)",
+          "pos": "verb",
+          "examples": [
+            {
+              "am": "አንቺ ጥሩ አስተማሪ ነሽ።",
+              "en": "You are a good teacher."
+            }
+          ]
+        }
+      ],
+      "seeAlso": [
+        "ነኝ"
+      ]
+    },
+    {
+      "am": "ነው",
+      "tr": "new",
+      "category": "grammar",
+      "frequency": 1500,
+      "labels": [
+        "core",
+        "grammar"
+      ],
+      "senses": [
+        {
+          "en": "he is; it is",
+          "pos": "verb",
+          "examples": [
+            {
+              "am": "ይህ ቤት ነው።",
+              "en": "This is a house."
+            }
+          ]
+        }
+      ],
+      "forms": [
+        "ናት",
+        "ናቸው",
+        "አይደለም"
+      ],
+      "seeAlso": [
+        "ናት",
+        "አይደለም"
+      ]
+    },
+    {
+      "am": "ናት",
+      "tr": "nat",
+      "category": "grammar",
+      "frequency": 1320,
+      "labels": [
+        "core",
+        "grammar"
+      ],
+      "senses": [
+        {
+          "en": "she is; it is (feminine)",
+          "pos": "verb",
+          "examples": [
+            {
+              "am": "እሷ ታዋቂ ዘፋኝ ናት።",
+              "en": "She is a famous singer."
+            }
+          ]
+        }
+      ],
+      "seeAlso": [
+        "ነው"
+      ]
+    },
+    {
+      "am": "ነን",
+      "tr": "nen",
+      "category": "grammar",
+      "frequency": 1240,
+      "labels": [
+        "core",
+        "grammar"
+      ],
+      "senses": [
+        {
+          "en": "we are",
+          "pos": "verb",
+          "examples": [
+            {
+              "am": "እኛ ጓደኛሞች ነን።",
+              "en": "We are friends."
+            }
+          ]
+        }
+      ],
+      "seeAlso": [
+        "ነኝ"
+      ]
+    },
+    {
+      "am": "ናችሁ",
+      "tr": "nachihu",
+      "category": "grammar",
+      "frequency": 1180,
+      "labels": [
+        "core",
+        "grammar"
+      ],
+      "senses": [
+        {
+          "en": "you are (plural or polite)",
+          "pos": "verb",
+          "examples": [
+            {
+              "am": "እናንተ ተማሪዎች ናችሁ።",
+              "en": "You are students."
+            }
+          ]
+        }
+      ],
+      "seeAlso": [
+        "ነኝ"
+      ]
+    },
+    {
+      "am": "ናቸው",
+      "tr": "nachew",
+      "category": "grammar",
+      "frequency": 1220,
+      "labels": [
+        "core",
+        "grammar"
+      ],
+      "senses": [
+        {
+          "en": "they are",
+          "pos": "verb",
+          "examples": [
+            {
+              "am": "እነሱ ወንድሞቼ ናቸው።",
+              "en": "They are my brothers."
+            }
+          ]
+        }
+      ],
+      "seeAlso": [
+        "ነኝ"
+      ]
+    },
+    {
+      "am": "አለኝ",
+      "tr": "alegn",
+      "category": "grammar",
+      "frequency": 1200,
+      "labels": [
+        "core",
+        "grammar"
+      ],
+      "senses": [
+        {
+          "en": "I have; there is to me",
+          "pos": "verb",
+          "gloss": "literally ‘there is to me’",
+          "examples": [
+            {
+              "am": "አንድ ጥያቄ አለኝ።",
+              "en": "I have a question."
+            }
+          ]
+        }
+      ],
+      "note": "Possession is expressed with አለ plus a possessive suffix: አለኝ (I have), አለህ (you have, m.), አላት (she has), አለን (we have), አላቸው (they have).",
+      "forms": [
+        "አለህ",
+        "አለሽ",
+        "አላት",
+        "አለን",
+        "አላቸው"
+      ],
+      "seeAlso": [
+        "የለም"
+      ]
+    },
+    {
+      "am": "የለም",
+      "tr": "yelem",
+      "category": "grammar",
+      "frequency": 1150,
+      "labels": [
+        "core",
+        "grammar"
+      ],
+      "senses": [
+        {
+          "en": "there is not; no",
+          "pos": "verb",
+          "examples": [
+            {
+              "am": "ችግር የለም።",
+              "en": "No problem."
+            }
+          ]
+        }
+      ],
+      "note": "The negative of አለ (there is). It is also the natural reply to ‘thank you’ in some contexts, but አይመስገንም is more specific.",
+      "forms": [
+        "የለሽ",
+        "የላት",
+        "የለን",
+        "የላቸው"
+      ],
+      "seeAlso": [
+        "አለኝ"
+      ]
+    },
+    {
+      "am": "ይቅርታ",
+      "tr": "yiqirta",
+      "category": "greetings",
+      "frequency": 1030,
+      "labels": [
+        "core",
+        "polite"
+      ],
+      "senses": [
+        {
+          "en": "sorry; forgiveness; excuse me",
+          "pos": "noun",
+          "labels": [
+            "polite"
+          ],
+          "examples": [
+            {
+              "am": "ይቅርታ፣ ዘግይቻለሁ።",
+              "en": "Sorry, I'm late."
+            }
+          ]
+        }
+      ],
+      "note": "Use ይቅርታ for an apology. To ask someone's pardon more explicitly, say ይቅርታ አድርግልኝ (yiqirta adriglin).",
+      "seeAlso": [
+        "አይዞህ"
+      ]
+    },
+    {
+      "am": "እንዴት",
+      "tr": "endet",
+      "category": "grammar",
+      "frequency": 1270,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "how",
+          "pos": "adverb",
+          "examples": [
+            {
+              "am": "እንዴት ነህ?",
+              "en": "How are you? (to a man)"
+            }
+          ]
+        }
+      ],
+      "note": "In questions, እንዴት can mean ‘how’ or express surprise, like ‘really?’. The exact form of ‘to be’ changes with the subject.",
+      "forms": [
+        "እንዴት ነህ",
+        "እንዴት ነሽ",
+        "እንዴት ነዎት"
+      ],
+      "seeAlso": [
+        "ምን",
+        "ማን"
+      ]
+    },
+    {
+      "am": "መጣ",
+      "tr": "meta",
+      "category": "core",
+      "frequency": 1350,
+      "featured": true,
+      "labels": [
+        "core",
+        "verb"
+      ],
+      "senses": [
+        {
+          "en": "to come",
+          "pos": "verb",
+          "examples": [
+            {
+              "am": "ነገ ወደ ቤትህ እመጣለሁ።",
+              "en": "I will come to your house tomorrow."
+            }
+          ]
+        }
+      ],
+      "forms": [
+        "መጣሁ",
+        "መጣች",
+        "መጡ",
+        "እመጣለሁ",
+        "ትመጣለች",
+        "ይመጣል",
+        "ልምጣ",
+        "ኑ",
+        "አልመጣሁም"
+      ],
+      "note": "The citation form is the third-person masculine singular perfective. In dictionaries, verbs are normally listed this way, not as an infinitive.",
+      "seeAlso": [
+        "ሄደ",
+        "ተመለሰ"
+      ]
+    },
+    {
+      "am": "ሄደ",
+      "tr": "hede",
+      "category": "core",
+      "frequency": 1330,
+      "labels": [
+        "core",
+        "verb"
+      ],
+      "senses": [
+        {
+          "en": "to go",
+          "pos": "verb",
+          "examples": [
+            {
+              "am": "ዛሬ ወደ ገበያ ሄድኩ።",
+              "en": "I went to the market today."
+            }
+          ]
+        }
+      ],
+      "forms": [
+        "ሄድኩ",
+        "ሄደች",
+        "ሄዱ",
+        "እሄዳለሁ",
+        "ትሄዳለች",
+        "ይሄዳል",
+        "ሂድ",
+        "ሂጂ"
+      ],
+      "seeAlso": [
+        "መጣ"
+      ]
+    },
+    {
+      "am": "ጠጣ",
+      "tr": "teta",
+      "category": "core",
+      "frequency": 1320,
+      "labels": [
+        "core",
+        "verb"
+      ],
+      "senses": [
+        {
+          "en": "to drink",
+          "pos": "verb",
+          "examples": [
+            {
+              "am": "ብዙ ውሃ ጠጣ።",
+              "en": "Drink a lot of water. (to a man)"
+            }
+          ]
+        },
+        {
+          "en": "to smoke",
+          "pos": "verb",
+          "labels": [
+            "colloquial"
+          ],
+          "gloss": "used with cigarettes and other smoked things"
+        }
+      ],
+      "forms": [
+        "ጠጣሁ",
+        "ጠጣች",
+        "ጠጡ",
+        "እጠጣለሁ",
+        "ጠጪ",
+        "ጠጡ"
+      ],
+      "seeAlso": [
+        "በላ",
+        "ውሃ"
+      ]
+    },
+    {
+      "am": "በላ",
+      "tr": "bela",
+      "category": "core",
+      "frequency": 1300,
+      "labels": [
+        "core",
+        "verb"
+      ],
+      "senses": [
+        {
+          "en": "to eat",
+          "pos": "verb",
+          "examples": [
+            {
+              "am": "እንጀራ በላሁ።",
+              "en": "I ate injera."
+            }
+          ]
+        }
+      ],
+      "forms": [
+        "በላሁ",
+        "በላች",
+        "በሉ",
+        "እበላለሁ",
+        "ብላ",
+        "ብዪ"
+      ],
+      "seeAlso": [
+        "ጠጣ",
+        "ምግብ"
+      ]
+    },
+    {
+      "am": "ተናገረ",
+      "tr": "tenagere",
+      "category": "core",
+      "frequency": 1210,
+      "labels": [
+        "core",
+        "verb"
+      ],
+      "senses": [
+        {
+          "en": "to speak; to talk",
+          "pos": "verb",
+          "examples": [
+            {
+              "am": "እባክህ፣ ቀስ ብለህ ተናገር።",
+              "en": "Please, speak slowly. (to a man)"
+            }
+          ]
+        }
+      ],
+      "forms": [
+        "ተናገርኩ",
+        "ተናገረች",
+        "ተናገሩ",
+        "እናገራለሁ",
+        "ተናገር"
+      ],
+      "seeAlso": [
+        "ቃል",
+        "ቋንቋ"
+      ]
+    },
+    {
+      "am": "ተማረ",
+      "tr": "temare",
+      "category": "education",
+      "frequency": 1200,
+      "labels": [
+        "core",
+        "verb"
+      ],
+      "senses": [
+        {
+          "en": "to learn; to study",
+          "pos": "verb",
+          "examples": [
+            {
+              "am": "አማርኛ እየተማርኩ ነው።",
+              "en": "I am learning Amharic."
+            }
+          ]
+        }
+      ],
+      "forms": [
+        "ተማርኩ",
+        "ተማረች",
+        "ተማሩ",
+        "እማራለሁ",
+        "ተማሪ",
+        "ትምህርት"
+      ],
+      "seeAlso": [
+        "አስተማረ",
+        "ተማሪ"
+      ]
+    },
+    {
+      "am": "አስተማረ",
+      "tr": "astemare",
+      "category": "education",
+      "frequency": 1150,
+      "labels": [
+        "core",
+        "verb"
+      ],
+      "senses": [
+        {
+          "en": "to teach; to instruct",
+          "pos": "verb",
+          "gloss": "causative of ተማረ, literally ‘to cause to learn’",
+          "examples": [
+            {
+              "am": "አስተማሪዋ አማርኛ ታስተምራለች።",
+              "en": "The teacher teaches Amharic."
+            }
+          ]
+        }
+      ],
+      "forms": [
+        "አስተማረች",
+        "አስተማሩ",
+        "አስተምራለሁ",
+        "አስተምር"
+      ],
+      "seeAlso": [
+        "ተማረ",
+        "አስተማሪ"
+      ]
+    },
+    {
+      "am": "ጻፈ",
+      "tr": "tsafe",
+      "category": "core",
+      "frequency": 1120,
+      "labels": [
+        "core",
+        "verb"
+      ],
+      "senses": [
+        {
+          "en": "to write",
+          "pos": "verb",
+          "examples": [
+            {
+              "am": "ደብዳቤ ጻፍኩ።",
+              "en": "I wrote a letter."
+            }
+          ]
+        }
+      ],
+      "variants": [
+        "ጸሐፈ"
+      ],
+      "forms": [
+        "ጻፍኩ",
+        "ጻፈች",
+        "ጻፉ",
+        "እጽፋለሁ",
+        "ጻፍ",
+        "ጻፊ",
+        "መጽሐፍ"
+      ],
+      "seeAlso": [
+        "አነበበ",
+        "መጽሐፍ"
+      ]
+    },
+    {
+      "am": "አነበበ",
+      "tr": "anebebe",
+      "category": "core",
+      "frequency": 1100,
+      "labels": [
+        "core",
+        "verb"
+      ],
+      "senses": [
+        {
+          "en": "to read",
+          "pos": "verb",
+          "examples": [
+            {
+              "am": "ይህን መጽሐፍ አንብቤዋለሁ።",
+              "en": "I have read this book."
+            }
+          ]
+        }
+      ],
+      "forms": [
+        "አነበብኩ",
+        "አነበበች",
+        "አነበቡ",
+        "አነባለሁ",
+        "አንብብ",
+        "አንቢ"
+      ],
+      "seeAlso": [
+        "ጻፈ",
+        "መጽሐፍ"
+      ]
+    },
+    {
+      "am": "ፈለገ",
+      "tr": "felege",
+      "category": "core",
+      "frequency": 1230,
+      "labels": [
+        "core",
+        "verb"
+      ],
+      "senses": [
+        {
+          "en": "to want; to look for",
+          "pos": "verb",
+          "examples": [
+            {
+              "am": "ትልቅ ቤት እፈልጋለሁ።",
+              "en": "I want a big house."
+            }
+          ]
+        }
+      ],
+      "forms": [
+        "ፈለግኩ",
+        "ፈለገች",
+        "ፈለጉ",
+        "እፈልጋለሁ",
+        "ፈልግ",
+        "ፈልጊ"
+      ],
+      "seeAlso": [
+        "ተስፋ"
+      ]
+    },
+    {
+      "am": "ሰራ",
+      "tr": "sera",
+      "category": "everyday",
+      "frequency": 1180,
+      "labels": [
+        "core",
+        "verb"
+      ],
+      "senses": [
+        {
+          "en": "to make; to do; to work",
+          "pos": "verb",
+          "examples": [
+            {
+              "am": "እናቴ ጣፋጭ ምግብ ሰራች።",
+              "en": "My mother made delicious food."
+            }
+          ]
+        }
+      ],
+      "variants": [
+        "ሠራ"
+      ],
+      "forms": [
+        "ሰራሁ",
+        "ሰራች",
+        "ሰሩ",
+        "እሰራለሁ",
+        "ስራ",
+        "ሥራ"
+      ],
+      "seeAlso": [
+        "ስራ"
+      ]
+    },
+    {
+      "am": "ስራ",
+      "tr": "sira",
+      "category": "everyday",
+      "frequency": 1250,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "work; job",
+          "pos": "noun",
+          "examples": [
+            {
+              "am": "ስራዬን እወዳለሁ።",
+              "en": "I love my job."
+            }
+          ]
+        },
+        {
+          "en": "task; action",
+          "pos": "noun"
+        }
+      ],
+      "variants": [
+        "ሥራ"
+      ],
+      "forms": [
+        "ስራዬ",
+        "ስራህ",
+        "ስራው",
+        "ስራዎች"
+      ],
+      "seeAlso": [
+        "ሰራ"
+      ]
+    },
+    {
+      "am": "ቤት",
+      "tr": "bet",
+      "category": "everyday",
+      "frequency": 1300,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "house; home",
+          "pos": "noun",
+          "examples": [
+            {
+              "am": "ቤቴ ከገበያው አጠገብ ነው።",
+              "en": "My house is near the market."
+            }
+          ]
+        },
+        {
+          "en": "room",
+          "pos": "noun"
+        },
+        {
+          "en": "family; household",
+          "pos": "noun",
+          "labels": [
+            "figurative"
+          ]
+        }
+      ],
+      "note": "The same word covers house, home and room; context decides. ቤተሰብ is the more explicit word for family.",
+      "forms": [
+        "ቤቴ",
+        "ቤትህ",
+        "ቤቷ",
+        "ቤቶች"
+      ],
+      "seeAlso": [
+        "ቤተሰብ",
+        "ትምህርት ቤት"
+      ]
+    },
+    {
+      "am": "ገበያ",
+      "tr": "gebeya",
+      "category": "everyday",
+      "frequency": 1120,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "market; marketplace",
+          "pos": "noun",
+          "examples": [
+            {
+              "am": "ዛሬ ገበያ ሄጄ አትክልት ገዛሁ።",
+              "en": "Today I went to the market and bought vegetables."
+            }
+          ]
+        }
+      ],
+      "forms": [
+        "ገበያው",
+        "ገበያዎች"
+      ],
+      "seeAlso": [
+        "ገንዘብ",
+        "መንገድ"
+      ]
+    },
+    {
+      "am": "ገንዘብ",
+      "tr": "genzeb",
+      "category": "business",
+      "frequency": 1140,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "money",
+          "pos": "noun",
+          "examples": [
+            {
+              "am": "ገንዘብ ለመቀየር ወደ ባንክ ሄድኩ።",
+              "en": "I went to the bank to exchange money."
+            }
+          ]
+        }
+      ],
+      "forms": [
+        "ገንዘቤ",
+        "ገንዘብህ",
+        "ገንዘቡ"
+      ],
+      "seeAlso": [
+        "ባንክ",
+        "ዋጋ"
+      ]
+    },
+    {
+      "am": "መንገድ",
+      "tr": "menged",
+      "category": "travel",
+      "frequency": 1080,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "road; way; route",
+          "pos": "noun",
+          "examples": [
+            {
+              "am": "ይህ መንገድ ወደ ገበያ ይወስዳል።",
+              "en": "This road leads to the market."
+            }
+          ]
+        }
+      ],
+      "forms": [
+        "መንገዴ",
+        "መንገዱ",
+        "መንገዶች"
+      ],
+      "seeAlso": [
+        "ጉዞ",
+        "ካርታ"
+      ]
+    },
+    {
+      "am": "ጊዜ",
+      "tr": "gize",
+      "category": "time",
+      "frequency": 1180,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "time",
+          "pos": "noun",
+          "examples": [
+            {
+              "am": "ጊዜ ወርቅ ነው።",
+              "en": "Time is gold."
+            }
+          ]
+        }
+      ],
+      "forms": [
+        "ጊዜዬ",
+        "ጊዜው",
+        "ጊዜዎች"
+      ],
+      "seeAlso": [
+        "ዛሬ",
+        "ነገ"
+      ]
+    },
+    {
+      "am": "ዛሬ",
+      "tr": "zare",
+      "category": "time",
+      "frequency": 1160,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "today",
+          "pos": "adverb",
+          "examples": [
+            {
+              "am": "ዛሬ ምን ሰራህ?",
+              "en": "What did you do today? (to a man)"
+            }
+          ]
+        }
+      ],
+      "seeAlso": [
+        "ነገ",
+        "ትናንት"
+      ]
+    },
+    {
+      "am": "ነገ",
+      "tr": "nege",
+      "category": "time",
+      "frequency": 1140,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "tomorrow",
+          "pos": "adverb",
+          "examples": [
+            {
+              "am": "ነገ እንገናኝ።",
+              "en": "See you tomorrow."
+            }
+          ]
+        }
+      ],
+      "seeAlso": [
+        "ዛሬ",
+        "ትናንት"
+      ]
+    },
+    {
+      "am": "ትናንት",
+      "tr": "tinant",
+      "category": "time",
+      "frequency": 1100,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "yesterday",
+          "pos": "adverb",
+          "examples": [
+            {
+              "am": "ትናንት ወደ ቤቴ መጣ።",
+              "en": "He came to my house yesterday."
+            }
+          ]
+        }
+      ],
+      "seeAlso": [
+        "ዛሬ",
+        "ነገ"
+      ]
+    },
+    {
+      "am": "ቤተሰብ",
+      "tr": "beteseb",
+      "category": "family",
+      "frequency": 1140,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "family",
+          "pos": "noun",
+          "examples": [
+            {
+              "am": "ቤተሰቤ አዲስ አበባ ይኖራል።",
+              "en": "My family lives in Addis Ababa."
+            }
+          ]
+        }
+      ],
+      "forms": [
+        "ቤተሰቤ",
+        "ቤተሰቡ",
+        "ቤተሰቦች"
+      ],
+      "seeAlso": [
+        "ቤት",
+        "እናት",
+        "አባት"
+      ]
+    },
+    {
+      "am": "ጓደኛ",
+      "tr": "gwadenya",
+      "category": "family",
+      "frequency": 1120,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "friend",
+          "pos": "noun",
+          "examples": [
+            {
+              "am": "እሱ የቅርብ ጓደኛዬ ነው።",
+              "en": "He is my close friend."
+            }
+          ]
+        },
+        {
+          "en": "partner; companion",
+          "pos": "noun"
+        }
+      ],
+      "forms": [
+        "ጓደኛዬ",
+        "ጓደኛህ",
+        "ጓደኞች",
+        "ጓደኛሞች"
+      ],
+      "seeAlso": [
+        "ፍቅር",
+        "ቤተሰብ"
+      ]
+    },
+    {
+      "am": "ፍቅር",
+      "tr": "fiqir",
+      "category": "emotions",
+      "frequency": 1140,
+      "featured": true,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "love",
+          "pos": "noun",
+          "examples": [
+            {
+              "am": "ፍቅር ሁሉን ያሸንፋል።",
+              "en": "Love conquers all."
+            }
+          ]
+        }
+      ],
+      "forms": [
+        "ፍቅሬ",
+        "ፍቅሩ",
+        "ፍቅሮች"
+      ],
+      "seeAlso": [
+        "ወደደ",
+        "ጓደኛ"
+      ]
+    },
+    {
+      "am": "ደስታ",
+      "tr": "desta",
+      "category": "emotions",
+      "frequency": 1080,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "happiness; joy; delight",
+          "pos": "noun",
+          "examples": [
+            {
+              "am": "ደስታዬን መግለጽ እፈልጋለሁ።",
+              "en": "I want to express my joy."
+            }
+          ]
+        }
+      ],
+      "forms": [
+        "ደስታዬ",
+        "ደስታው"
+      ],
+      "seeAlso": [
+        "ሀዘን",
+        "ስሜት"
+      ]
+    },
+    {
+      "am": "ሀዘን",
+      "tr": "hazen",
+      "category": "emotions",
+      "frequency": 960,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "sadness; sorrow; grief",
+          "pos": "noun"
+        }
+      ],
+      "variants": [
+        "ሐዘን",
+        "ኀዘን"
+      ],
+      "forms": [
+        "ሀዘኔ",
+        "ሀዘኑ"
+      ],
+      "seeAlso": [
+        "ደስታ",
+        "ስሜት"
+      ]
+    },
+    {
+      "am": "ተስፋ",
+      "tr": "tesfa",
+      "category": "emotions",
+      "frequency": 1040,
+      "featured": true,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "hope; expectation",
+          "pos": "noun",
+          "examples": [
+            {
+              "am": "ተስፋ አልቆርጥም።",
+              "en": "I will not give up hope."
+            }
+          ]
+        }
+      ],
+      "forms": [
+        "ተስፋዬ",
+        "ተስፋው",
+        "ተስፋዎች"
+      ],
+      "seeAlso": [
+        "ፍቅር",
+        "ስኬት"
+      ]
+    },
+    {
+      "am": "ስሜት",
+      "tr": "simet",
+      "category": "emotions",
+      "frequency": 1000,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "feeling; emotion; sense",
+          "pos": "noun",
+          "examples": [
+            {
+              "am": "ስሜቴን መግለጽ እፈልጋለሁ።",
+              "en": "I want to express my feelings."
+            }
+          ]
+        }
+      ],
+      "forms": [
+        "ስሜቴ",
+        "ስሜቱ",
+        "ስሜቶች"
+      ],
+      "seeAlso": [
+        "ደስታ",
+        "ሀዘን"
+      ]
+    },
+    {
+      "am": "ሀሳብ",
+      "tr": "hasab",
+      "category": "core",
+      "frequency": 1060,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "idea; thought; opinion",
+          "pos": "noun",
+          "examples": [
+            {
+              "am": "ጥሩ ሀሳብ አለኝ።",
+              "en": "I have a good idea."
+            }
+          ]
+        }
+      ],
+      "variants": [
+        "ሐሳብ",
+        "ኀሳብ"
+      ],
+      "forms": [
+        "ሀሳቤ",
+        "ሀሳቡ",
+        "ሀሳቦች"
+      ],
+      "seeAlso": [
+        "እውቀት",
+        "ችሎታ"
+      ]
+    },
+    {
+      "am": "እውነት",
+      "tr": "ewnet",
+      "category": "core",
+      "frequency": 1050,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "truth; reality",
+          "pos": "noun",
+          "examples": [
+            {
+              "am": "እውነት ተናገር።",
+              "en": "Tell the truth. (to a man)"
+            }
+          ]
+        }
+      ],
+      "forms": [
+        "እውነቴ",
+        "እውነቱ"
+      ],
+      "seeAlso": [
+        "ፍትህ",
+        "ሀሳብ"
+      ]
+    },
+    {
+      "am": "ፍትህ",
+      "tr": "fitih",
+      "category": "law",
+      "frequency": 980,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "justice",
+          "pos": "noun",
+          "examples": [
+            {
+              "am": "ፍትህ ለሁሉም ይፈለጋል።",
+              "en": "Justice is sought for everyone."
+            }
+          ]
+        }
+      ],
+      "forms": [
+        "ፍትሔ",
+        "ፍትሑ"
+      ],
+      "seeAlso": [
+        "ሕግ",
+        "ፍርድ ቤት"
+      ]
+    },
+    {
+      "am": "ችሎታ",
+      "tr": "chilota",
+      "category": "core",
+      "frequency": 960,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "ability; skill; capacity",
+          "pos": "noun"
+        }
+      ],
+      "forms": [
+        "ችሎታዬ",
+        "ችሎታው",
+        "ችሎታዎች"
+      ],
+      "seeAlso": [
+        "እውቀት",
+        "ተስፋ"
+      ]
+    },
+    {
+      "am": "ቃል",
+      "tr": "qal",
+      "category": "language",
+      "frequency": 1050,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "word",
+          "pos": "noun"
+        },
+        {
+          "en": "promise; word of honor",
+          "pos": "noun",
+          "examples": [
+            {
+              "am": "የተናገረውን ቃል ጠበቀ።",
+              "en": "He kept his word."
+            }
+          ]
+        },
+        {
+          "en": "voice; sound",
+          "pos": "noun",
+          "labels": [
+            "figurative"
+          ]
+        }
+      ],
+      "forms": [
+        "ቃላት",
+        "ቃሉ",
+        "ቃሌ"
+      ],
+      "seeAlso": [
+        "ቋንቋ",
+        "ተናገረ"
+      ]
+    },
+    {
+      "am": "ቋንቋ",
+      "tr": "kwanqwa",
+      "category": "language",
+      "frequency": 1040,
+      "featured": true,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "language",
+          "pos": "noun",
+          "examples": [
+            {
+              "am": "አማርኛ ውብ ቋንቋ ነው።",
+              "en": "Amharic is a beautiful language."
+            }
+          ]
+        }
+      ],
+      "forms": [
+        "ቋንቋዬ",
+        "ቋንቋው",
+        "ቋንቋዎች"
+      ],
+      "seeAlso": [
+        "ቃል",
+        "አማርኛ",
+        "እንግሊዝኛ"
+      ]
+    },
+    {
+      "am": "አማርኛ",
+      "tr": "amarenya",
+      "category": "language",
+      "frequency": 1100,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "Amharic (language)",
+          "pos": "proper noun",
+          "examples": [
+            {
+              "am": "አማርኛ በየቀኑ እናገራለሁ።",
+              "en": "I speak Amharic every day."
+            }
+          ]
+        },
+        {
+          "en": "Amharic (of or relating to the Amhara people or language)",
+          "pos": "adjective"
+        }
+      ],
+      "forms": [
+        "አማርኛው",
+        "አማርኛን"
+      ],
+      "seeAlso": [
+        "ቋንቋ",
+        "ኢትዮጵያ"
+      ]
+    },
+    {
+      "am": "እንግሊዝኛ",
+      "tr": "englizinya",
+      "category": "language",
+      "frequency": 1020,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "English (language)",
+          "pos": "proper noun"
+        },
+        {
+          "en": "English (of England or the English language)",
+          "pos": "adjective"
+        }
+      ],
+      "variants": [
+        "እንግሊዘኛ"
+      ],
+      "forms": [
+        "እንግሊዝኛው",
+        "እንግሊዝኛን"
+      ],
+      "seeAlso": [
+        "ቋንቋ",
+        "አማርኛ"
+      ]
+    },
+    {
+      "am": "መጽሐፍ",
+      "tr": "metsehaf",
+      "category": "education",
+      "frequency": 1080,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "book",
+          "pos": "noun",
+          "examples": [
+            {
+              "am": "ይህን መጽሐፍ አንብቤዋለሁ።",
+              "en": "I have read this book."
+            }
+          ]
+        }
+      ],
+      "variants": [
+        "መጽሃፍ"
+      ],
+      "forms": [
+        "መጽሐፌ",
+        "መጽሐፉ",
+        "መጽሐፍት"
+      ],
+      "seeAlso": [
+        "አነበበ",
+        "ጻፈ"
+      ]
+    },
+    {
+      "am": "ትምህርት",
+      "tr": "timihirt",
+      "category": "education",
+      "frequency": 1120,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "education; learning",
+          "pos": "noun",
+          "examples": [
+            {
+              "am": "ትምህርት ለልጆች ትልቅ ዕድል ይሰጣል።",
+              "en": "Education gives children a great opportunity."
+            }
+          ]
+        },
+        {
+          "en": "lesson",
+          "pos": "noun"
+        }
+      ],
+      "forms": [
+        "ትምህርቴ",
+        "ትምህርቱ",
+        "ትምህርቶች"
+      ],
+      "seeAlso": [
+        "ትምህርት ቤት",
+        "ተማረ"
+      ]
+    },
+    {
+      "am": "ትምህርት ቤት",
+      "tr": "timihirt bet",
+      "category": "education",
+      "frequency": 1100,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "school",
+          "pos": "noun",
+          "examples": [
+            {
+              "am": "ልጆቹ ወደ ትምህርት ቤት ሄዱ።",
+              "en": "The children went to school."
+            }
+          ]
+        }
+      ],
+      "forms": [
+        "ትምህርት ቤቴ",
+        "ትምህርት ቤቱ",
+        "ትምህርት ቤቶች"
+      ],
+      "seeAlso": [
+        "ትምህርት",
+        "ተማሪ"
+      ]
+    },
+    {
+      "am": "አስተማሪ",
+      "tr": "astemari",
+      "category": "education",
+      "frequency": 1060,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "teacher",
+          "pos": "noun",
+          "examples": [
+            {
+              "am": "አስተማሪው ጥሩ ነው።",
+              "en": "The teacher is good."
+            }
+          ]
+        }
+      ],
+      "forms": [
+        "አስተማሪዬ",
+        "አስተማሪው",
+        "አስተማሪዎች"
+      ],
+      "seeAlso": [
+        "ተማሪ",
+        "ትምህርት"
+      ]
+    },
+    {
+      "am": "ተማሪ",
+      "tr": "temari",
+      "category": "education",
+      "frequency": 1060,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "student",
+          "pos": "noun",
+          "examples": [
+            {
+              "am": "እኔ ተማሪ ነኝ።",
+              "en": "I am a student."
+            }
+          ]
+        }
+      ],
+      "forms": [
+        "ተማሪዬ",
+        "ተማሪው",
+        "ተማሪዎች"
+      ],
+      "seeAlso": [
+        "ተማረ",
+        "አስተማሪ"
+      ]
+    },
+    {
+      "am": "እናት",
+      "tr": "enat",
+      "category": "family",
+      "frequency": 1120,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "mother",
+          "pos": "noun",
+          "examples": [
+            {
+              "am": "እናቴ በጣም ትወደኛለች።",
+              "en": "My mother loves me very much."
+            }
+          ]
+        }
+      ],
+      "forms": [
+        "እናቴ",
+        "እናትህ",
+        "እናቶች"
+      ],
+      "seeAlso": [
+        "አባት",
+        "ቤተሰብ"
+      ]
+    },
+    {
+      "am": "አባት",
+      "tr": "abat",
+      "category": "family",
+      "frequency": 1080,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "father",
+          "pos": "noun",
+          "examples": [
+            {
+              "am": "አባቴ ገበሬ ነው።",
+              "en": "My father is a farmer."
+            }
+          ]
+        },
+        {
+          "en": "ancestor",
+          "pos": "noun",
+          "labels": [
+            "formal"
+          ]
+        }
+      ],
+      "forms": [
+        "አባቴ",
+        "አባትህ",
+        "አባቶች"
+      ],
+      "seeAlso": [
+        "እናት",
+        "ቤተሰብ"
+      ]
+    },
+    {
+      "am": "ልጅ",
+      "tr": "lij",
+      "category": "family",
+      "frequency": 1100,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "child",
+          "pos": "noun",
+          "examples": [
+            {
+              "am": "ልጁ ትምህርት ቤት ሄደ።",
+              "en": "The child went to school."
+            }
+          ]
+        },
+        {
+          "en": "son; boy",
+          "pos": "noun",
+          "labels": [
+            "masculine"
+          ]
+        }
+      ],
+      "forms": [
+        "ልጄ",
+        "ልጅህ",
+        "ልጆች",
+        "ልጃገረድ"
+      ],
+      "seeAlso": [
+        "ቤተሰብ",
+        "ትምህርት"
+      ]
+    },
+    {
+      "am": "ውሃ",
+      "tr": "wiha",
+      "category": "food",
+      "frequency": 1180,
+      "featured": true,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "water",
+          "pos": "noun",
+          "examples": [
+            {
+              "am": "እባክህ፣ አንድ ብርጭቆ ውሃ ስጠኝ።",
+              "en": "Please, give me a glass of water."
+            }
+          ]
+        }
+      ],
+      "forms": [
+        "ውሃው",
+        "ውሃዬ"
+      ],
+      "seeAlso": [
+        "ቡና",
+        "ምግብ"
+      ]
+    },
+    {
+      "am": "ምግብ",
+      "tr": "migib",
+      "category": "food",
+      "frequency": 1120,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "food",
+          "pos": "noun",
+          "examples": [
+            {
+              "am": "የኢትዮጵያ ምግብ በጣም ጣፋጭ ነው።",
+              "en": "Ethiopian food is very delicious."
+            }
+          ]
+        },
+        {
+          "en": "meal",
+          "pos": "noun"
+        }
+      ],
+      "forms": [
+        "ምግቤ",
+        "ምግቡ",
+        "ምግቦች"
+      ],
+      "seeAlso": [
+        "በላ",
+        "እንጀራ"
+      ]
+    },
+    {
+      "am": "ቡና",
+      "tr": "buna",
+      "category": "food",
+      "frequency": 1120,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "coffee",
+          "pos": "noun",
+          "examples": [
+            {
+              "am": "ቡና እንጠጣ?",
+              "en": "Shall we drink coffee?"
+            }
+          ]
+        },
+        {
+          "en": "coffee bean; coffee ceremony",
+          "pos": "noun",
+          "labels": [
+            "cultural"
+          ]
+        }
+      ],
+      "note": "Coffee is central to Ethiopian hospitality. A traditional coffee ceremony can take an hour or more, with incense and three rounds of coffee.",
+      "forms": [
+        "ቡናው",
+        "ቡናዬ"
+      ],
+      "seeAlso": [
+        "ጀበና",
+        "ምግብ"
+      ]
+    },
+    {
+      "am": "እንጀራ",
+      "tr": "enjera",
+      "category": "food",
+      "frequency": 1060,
+      "labels": [
+        "core",
+        "culture"
+      ],
+      "senses": [
+        {
+          "en": "injera; Ethiopian flatbread made from teff",
+          "pos": "noun",
+          "examples": [
+            {
+              "am": "እንጀራን በእጅ እንበላለን።",
+              "en": "We eat injera with our hands."
+            }
+          ]
+        }
+      ],
+      "note": "injera is a large, soft sourdough flatbread. It is both the plate and the utensil for many Ethiopian meals.",
+      "forms": [
+        "እንጀራው",
+        "እንጀራዬ"
+      ],
+      "seeAlso": [
+        "ምግብ",
+        "ዶሮ ወጥ"
+      ]
+    },
+    {
+      "am": "ዶሮ ወጥ",
+      "tr": "doro wet",
+      "category": "food",
+      "frequency": 1000,
+      "labels": [
+        "culture"
+      ],
+      "senses": [
+        {
+          "en": "doro wat; spicy Ethiopian chicken stew",
+          "pos": "noun",
+          "examples": [
+            {
+              "am": "ዶሮ ወጥ ለበዓል ይዘጋጃል።",
+              "en": "Doro wat is prepared for holidays."
+            }
+          ]
+        }
+      ],
+      "note": "A celebratory dish of chicken, berbere and spiced butter, traditionally served with injera and often with a boiled egg.",
+      "seeAlso": [
+        "እንጀራ",
+        "ምግብ"
+      ]
+    },
+    {
+      "am": "ችግር",
+      "tr": "chigir",
+      "category": "core",
+      "frequency": 1080,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "problem; difficulty; trouble",
+          "pos": "noun",
+          "examples": [
+            {
+              "am": "ችግር የለም።",
+              "en": "No problem."
+            }
+          ]
+        }
+      ],
+      "forms": [
+        "ችግሬ",
+        "ችግሩ",
+        "ችግሮች"
+      ],
+      "seeAlso": [
+        "መፍትሄ",
+        "ጥያቄ"
+      ]
+    },
+    {
+      "am": "ጥያቄ",
+      "tr": "tiyaqe",
+      "category": "core",
+      "frequency": 1060,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "question; request; inquiry",
+          "pos": "noun",
+          "examples": [
+            {
+              "am": "አንድ ጥያቄ አለኝ።",
+              "en": "I have a question."
+            }
+          ]
+        }
+      ],
+      "forms": [
+        "ጥያቄዬ",
+        "ጥያቄው",
+        "ጥያቄዎች"
+      ],
+      "seeAlso": [
+        "መልስ",
+        "ችግር"
+      ]
+    },
+    {
+      "am": "መልስ",
+      "tr": "meles",
+      "category": "core",
+      "frequency": 1000,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "answer; response",
+          "pos": "noun",
+          "examples": [
+            {
+              "am": "መልሱን አላውቅም።",
+              "en": "I don't know the answer."
+            }
+          ]
+        }
+      ],
+      "forms": [
+        "መልሴ",
+        "መልሱ",
+        "መልሶች"
+      ],
+      "seeAlso": [
+        "ጥያቄ"
+      ]
+    },
+    {
+      "am": "ስኬት",
+      "tr": "siket",
+      "category": "core",
+      "frequency": 940,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "success; achievement",
+          "pos": "noun",
+          "examples": [
+            {
+              "am": "ስኬቱ በጥረት ተገኘ።",
+              "en": "Success was achieved through effort."
+            }
+          ]
+        }
+      ],
+      "forms": [
+        "ስኬቴ",
+        "ስኬቱ",
+        "ስኬቶች"
+      ],
+      "seeAlso": [
+        "ውድቀት",
+        "ተስፋ"
+      ]
+    },
+    {
+      "am": "ውድቀት",
+      "tr": "widqet",
+      "category": "core",
+      "frequency": 900,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "failure; collapse",
+          "pos": "noun",
+          "examples": [
+            {
+              "am": "ከውድቀት ተማር።",
+              "en": "Learn from failure. (to a man)"
+            }
+          ]
+        }
+      ],
+      "forms": [
+        "ውድቀቴ",
+        "ውድቀቱ"
+      ],
+      "seeAlso": [
+        "ስኬት",
+        "ለውጥ"
+      ]
+    },
+    {
+      "am": "ለውጥ",
+      "tr": "lewit",
+      "category": "core",
+      "frequency": 960,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "change; transformation",
+          "pos": "noun",
+          "examples": [
+            {
+              "am": "ለውጥ ይመጣል።",
+              "en": "Change will come."
+            }
+          ]
+        }
+      ],
+      "forms": [
+        "ለውጤ",
+        "ለውጡ",
+        "ለውጦች"
+      ],
+      "seeAlso": [
+        "እድገት",
+        "መሻሻል"
+      ]
+    },
+    {
+      "am": "እድገት",
+      "tr": "idiget",
+      "category": "core",
+      "frequency": 920,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "growth; progress; development",
+          "pos": "noun"
+        }
+      ],
+      "forms": [
+        "እድገቴ",
+        "እድገቱ",
+        "እድገቶች"
+      ],
+      "seeAlso": [
+        "ለውጥ",
+        "ስኬት"
+      ]
+    },
+    {
+      "am": "ዋጋ",
+      "tr": "waga",
+      "category": "business",
+      "frequency": 980,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "price; value; worth",
+          "pos": "noun",
+          "examples": [
+            {
+              "am": "የዚህ ስልክ ዋጋ ስንት ነው?",
+              "en": "How much is the price of this phone?"
+            }
+          ]
+        }
+      ],
+      "forms": [
+        "ዋጋው",
+        "ዋጋዎች"
+      ],
+      "seeAlso": [
+        "ገንዘብ",
+        "ቅናሽ"
+      ]
+    },
+    {
+      "am": "ውድ",
+      "tr": "wid",
+      "category": "business",
+      "frequency": 880,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "expensive; dear",
+          "pos": "adjective",
+          "examples": [
+            {
+              "am": "ይህ ስልክ በጣም ውድ ነው።",
+              "en": "This phone is very expensive."
+            }
+          ]
+        },
+        {
+          "en": "beloved; dear",
+          "pos": "adjective"
+        }
+      ],
+      "seeAlso": [
+        "ርካሽ",
+        "ዋጋ"
+      ]
+    },
+    {
+      "am": "ርካሽ",
+      "tr": "rikash",
+      "category": "business",
+      "frequency": 820,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "cheap; inexpensive",
+          "pos": "adjective",
+          "examples": [
+            {
+              "am": "ትኬቱ ርካሽ ነበር።",
+              "en": "The ticket was cheap."
+            }
+          ]
+        }
+      ],
+      "seeAlso": [
+        "ውድ",
+        "ዋጋ"
+      ]
+    },
+    {
+      "am": "አዲስ",
+      "tr": "adis",
+      "category": "core",
+      "frequency": 1140,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "new; fresh",
+          "pos": "adjective",
+          "examples": [
+            {
+              "am": "አዲስ ስልክ ገዛሁ።",
+              "en": "I bought a new phone."
+            }
+          ]
+        }
+      ],
+      "forms": [
+        "አዲስ አበባ"
+      ],
+      "seeAlso": [
+        "አሮጌ",
+        "ዘመናዊ"
+      ]
+    },
+    {
+      "am": "አሮጌ",
+      "tr": "aroge",
+      "category": "core",
+      "frequency": 960,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "old (of things); worn",
+          "pos": "adjective"
+        },
+        {
+          "en": "old-fashioned",
+          "pos": "adjective"
+        }
+      ],
+      "seeAlso": [
+        "አዲስ",
+        "ዘመናዊ"
+      ]
+    },
+    {
+      "am": "ትልቅ",
+      "tr": "tilq",
+      "category": "core",
+      "frequency": 1080,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "big; large; great",
+          "pos": "adjective",
+          "examples": [
+            {
+              "am": "ትልቅ ቤት እፈልጋለሁ።",
+              "en": "I want a big house."
+            }
+          ]
+        }
+      ],
+      "seeAlso": [
+        "ትንሽ"
+      ]
+    },
+    {
+      "am": "ትንሽ",
+      "tr": "tinsh",
+      "category": "core",
+      "frequency": 1040,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "small; little",
+          "pos": "adjective",
+          "examples": [
+            {
+              "am": "ትንሽ ልጅ በጣም ቆንጆ ናት።",
+              "en": "The little girl is very beautiful."
+            }
+          ]
+        }
+      ],
+      "seeAlso": [
+        "ትልቅ"
+      ]
+    },
+    {
+      "am": "ጥሩ",
+      "tr": "tiru",
+      "category": "core",
+      "frequency": 1120,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "good; fine; nice",
+          "pos": "adjective",
+          "examples": [
+            {
+              "am": "ይህ ጥሩ ሀሳብ ነው።",
+              "en": "This is a good idea."
+            }
+          ]
+        }
+      ],
+      "seeAlso": [
+        "መጥፎ",
+        "ቆንጆ"
+      ]
+    },
+    {
+      "am": "መጥፎ",
+      "tr": "metfo",
+      "category": "core",
+      "frequency": 960,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "bad; evil",
+          "pos": "adjective",
+          "examples": [
+            {
+              "am": "ይህ መጥፎ ዜና ነው።",
+              "en": "This is bad news."
+            }
+          ]
+        }
+      ],
+      "seeAlso": [
+        "ጥሩ"
+      ]
+    },
+    {
+      "am": "ቆንጆ",
+      "tr": "qonjo",
+      "category": "core",
+      "frequency": 900,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "beautiful; pretty; handsome",
+          "pos": "adjective",
+          "examples": [
+            {
+              "am": "አማርኛ ቆንጆ ቋንቋ ነው።",
+              "en": "Amharic is a beautiful language."
+            }
+          ]
+        }
+      ],
+      "seeAlso": [
+        "ጥሩ",
+        "ትንሽ"
+      ]
+    },
+    {
+      "am": "ፈጣን",
+      "tr": "fet'an",
+      "category": "core",
+      "frequency": 880,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "fast; quick",
+          "pos": "adjective",
+          "examples": [
+            {
+              "am": "ፈጣን መኪና አደገኛ ነው።",
+              "en": "A fast car is dangerous."
+            }
+          ]
+        }
+      ],
+      "seeAlso": [
+        "ቀስ"
+      ]
+    },
+    {
+      "am": "ቀላል",
+      "tr": "qelal",
+      "category": "core",
+      "frequency": 940,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "easy; simple",
+          "pos": "adjective",
+          "examples": [
+            {
+              "am": "ይህ ፈተና ቀላል ነበር።",
+              "en": "This exam was easy."
+            }
+          ]
+        },
+        {
+          "en": "light (in weight)",
+          "pos": "adjective"
+        }
+      ],
+      "seeAlso": [
+        "ከባድ"
+      ]
+    },
+    {
+      "am": "ከባድ",
+      "tr": "kebad",
+      "category": "core",
+      "frequency": 940,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "difficult; hard",
+          "pos": "adjective",
+          "examples": [
+            {
+              "am": "አማርኛ ከባድ አይደለም።",
+              "en": "Amharic is not difficult."
+            }
+          ]
+        },
+        {
+          "en": "heavy",
+          "pos": "adjective"
+        }
+      ],
+      "seeAlso": [
+        "ቀላል"
+      ]
+    },
+    {
+      "am": "ሙቅ",
+      "tr": "muq",
+      "category": "core",
+      "frequency": 860,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "hot (to the touch); warm",
+          "pos": "adjective",
+          "examples": [
+            {
+              "am": "ቡናው በጣም ሙቅ ነው።",
+              "en": "The coffee is very hot."
+            }
+          ]
+        }
+      ],
+      "seeAlso": [
+        "ቀዝቃዛ"
+      ]
+    },
+    {
+      "am": "ቀዝቃዛ",
+      "tr": "qezqaza",
+      "category": "core",
+      "frequency": 840,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "cold; cool",
+          "pos": "adjective",
+          "examples": [
+            {
+              "am": "ውሃው ቀዝቃዛ ነው።",
+              "en": "The water is cold."
+            }
+          ]
+        }
+      ],
+      "seeAlso": [
+        "ሙቅ"
+      ]
+    },
+    {
+      "am": "ብዙ",
+      "tr": "bizu",
+      "category": "core",
+      "frequency": 1060,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "many; much; a lot",
+          "pos": "adverb",
+          "examples": [
+            {
+              "am": "ብዙ ሰዎች መጡ።",
+              "en": "Many people came."
+            }
+          ]
+        }
+      ],
+      "seeAlso": [
+        "ጥቂት",
+        "ሁሉም"
+      ]
+    },
+    {
+      "am": "ጥቂት",
+      "tr": "tiqit",
+      "category": "core",
+      "frequency": 940,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "few; little; a bit",
+          "pos": "adverb",
+          "examples": [
+            {
+              "am": "ጥቂት ጊዜ ብቻ አለኝ።",
+              "en": "I have only a little time."
+            }
+          ]
+        }
+      ],
+      "seeAlso": [
+        "ብዙ"
+      ]
+    },
+    {
+      "am": "ሁሉም",
+      "tr": "hulum",
+      "category": "core",
+      "frequency": 1000,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "everyone; all",
+          "pos": "pronoun"
+        }
+      ],
+      "seeAlso": [
+        "ብዙ"
+      ]
+    },
+    {
+      "am": "ምን",
+      "tr": "min",
+      "category": "grammar",
+      "frequency": 1240,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "what",
+          "pos": "pronoun",
+          "examples": [
+            {
+              "am": "ስምህ ምን ነው?",
+              "en": "What is your name?"
+            }
+          ]
+        }
+      ],
+      "seeAlso": [
+        "ማን",
+        "የት",
+        "መቼ"
+      ]
+    },
+    {
+      "am": "ማን",
+      "tr": "man",
+      "category": "grammar",
+      "frequency": 1120,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "who",
+          "pos": "pronoun",
+          "examples": [
+            {
+              "am": "ያ ሰው ማን ነው?",
+              "en": "Who is that person?"
+            }
+          ]
+        }
+      ],
+      "seeAlso": [
+        "ምን"
+      ]
+    },
+    {
+      "am": "የት",
+      "tr": "yet",
+      "category": "grammar",
+      "frequency": 1080,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "where",
+          "pos": "adverb",
+          "examples": [
+            {
+              "am": "ቤትህ የት ነው?",
+              "en": "Where is your house?"
+            }
+          ]
+        }
+      ],
+      "seeAlso": [
+        "መቼ",
+        "እንዴት"
+      ]
+    },
+    {
+      "am": "መቼ",
+      "tr": "meche",
+      "category": "grammar",
+      "frequency": 1020,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "when",
+          "pos": "adverb",
+          "examples": [
+            {
+              "am": "መቼ ትመጣለህ?",
+              "en": "When will you come? (to a man)"
+            }
+          ]
+        }
+      ],
+      "seeAlso": [
+        "የት",
+        "ጊዜ"
+      ]
+    },
+    {
+      "am": "እኔ",
+      "tr": "ene",
+      "category": "grammar",
+      "frequency": 1180,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "I; me",
+          "pos": "pronoun"
+        }
+      ],
+      "forms": [
+        "እኔም"
+      ],
+      "seeAlso": [
+        "አንተ",
+        "እኛ"
+      ]
+    },
+    {
+      "am": "አንተ",
+      "tr": "ante",
+      "category": "grammar",
+      "frequency": 1120,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "you (singular, to a man)",
+          "pos": "pronoun"
+        }
+      ],
+      "seeAlso": [
+        "አንቺ",
+        "እናንተ"
+      ]
+    },
+    {
+      "am": "አንቺ",
+      "tr": "anchi",
+      "category": "grammar",
+      "frequency": 1000,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "you (singular, to a woman)",
+          "pos": "pronoun"
+        }
+      ],
+      "seeAlso": [
+        "አንተ",
+        "እናንተ"
+      ]
+    },
+    {
+      "am": "እኛ",
+      "tr": "egna",
+      "category": "grammar",
+      "frequency": 1060,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "we; us",
+          "pos": "pronoun"
+        }
+      ],
+      "seeAlso": [
+        "እኔ",
+        "እናንተ"
+      ]
+    },
+    {
+      "am": "እናንተ",
+      "tr": "enante",
+      "category": "grammar",
+      "frequency": 980,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "you (plural)",
+          "pos": "pronoun"
+        }
+      ],
+      "seeAlso": [
+        "እኛ",
+        "እነሱ"
+      ]
+    },
+    {
+      "am": "እነሱ",
+      "tr": "enesu",
+      "category": "grammar",
+      "frequency": 1020,
+      "labels": [
+        "core"
+      ],
+      "senses": [
+        {
+          "en": "they; them",
+          "pos": "pronoun"
+        }
+      ],
+      "seeAlso": [
+        "እኛ",
+        "እሱ",
+        "እሷ"
+      ]
+    }
+  ]
+}

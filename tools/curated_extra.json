@@ -1,0 +1,229 @@
+{
+  "entries": [
+    {
+      "am": "እና",
+      "tr": "ena",
+      "category": "grammar",
+      "frequency": 1200,
+      "labels": ["core", "grammar"],
+      "senses": [
+        {
+          "en": "and",
+          "pos": "conjunction",
+          "labels": ["grammar"],
+          "examples": [{"am": "አባት እና እናት።", "en": "Father and mother."}],
+          "translations": {"om": "fi"}
+        }
+      ],
+      "note": "The everyday coordinator for words and clauses."
+    },
+    {
+      "am": "ለምን",
+      "tr": "lem",
+      "category": "grammar",
+      "frequency": 1100,
+      "labels": ["core", "grammar"],
+      "senses": [
+        {
+          "en": "why",
+          "pos": "adverb",
+          "labels": ["question"],
+          "examples": [{"am": "ለምን ዘገየህ?", "en": "Why were you late? (to a man)"}],
+          "translations": {"om": "maaliif"}
+        }
+      ]
+    },
+    {
+      "am": "እንዲሁም",
+      "tr": "endihum",
+      "category": "grammar",
+      "frequency": 900,
+      "labels": ["grammar"],
+      "senses": [
+        {
+          "en": "also; as well; likewise",
+          "pos": "adverb",
+          "examples": [{"am": "እንዲሁም እኔ እመጣለሁ።", "en": "I will come as well."}],
+          "translations": {"om": "akkasumas"}
+        }
+      ]
+    },
+    {
+      "am": "ይሁን",
+      "tr": "yihun",
+      "category": "grammar",
+      "frequency": 950,
+      "labels": ["core", "spoken"],
+      "senses": [
+        {
+          "en": "OK; all right; let it be",
+          "pos": "interjection",
+          "examples": [{"am": "ይሁን፣ ነገ እንገናኝ።", "en": "OK, see you tomorrow."}],
+          "translations": {"om": "tola"}
+        }
+      ]
+    },
+    {
+      "am": "ቢያንስ",
+      "tr": "biyans",
+      "category": "grammar",
+      "frequency": 800,
+      "labels": ["grammar"],
+      "senses": [
+        {
+          "en": "at least",
+          "pos": "adverb",
+          "examples": [{"am": "ቢያንስ አንድ ጊዜ ሞክር።", "en": "Try at least once."}],
+          "translations": {"om": "yoo xiqqaate"}
+        }
+      ]
+    },
+    {
+      "am": "በኋላ",
+      "tr": "behuala",
+      "category": "grammar",
+      "frequency": 1000,
+      "labels": ["core", "grammar"],
+      "senses": [
+        {
+          "en": "after; later; afterwards",
+          "pos": "adverb",
+          "examples": [{"am": "ከምሳ በኋላ እንሂድ።", "en": "Let us go after lunch."}],
+          "translations": {"om": "booda"}
+        }
+      ]
+    },
+    {
+      "am": "በፊት",
+      "tr": "befat",
+      "category": "grammar",
+      "frequency": 1000,
+      "labels": ["core", "grammar"],
+      "senses": [
+        {
+          "en": "before; in front of; ago",
+          "pos": "adverb",
+          "examples": [{"am": "ቤቴ ከገበያው በፊት ነው።", "en": "My house is in front of the market."}],
+          "translations": {"om": "dura"}
+        }
+      ]
+    },
+    {
+      "am": "አንዳንድ",
+      "tr": "andand",
+      "category": "grammar",
+      "frequency": 750,
+      "labels": ["grammar"],
+      "senses": [
+        {
+          "en": "some; certain",
+          "pos": "determiner",
+          "examples": [{"am": "አንዳንድ ተማሪዎች ጠዋት ይመጣሉ።", "en": "Some students come in the morning."}],
+          "translations": {"om": "tokko tokko"}
+        }
+      ]
+    },
+    {
+      "am": "ጀምሮ",
+      "tr": "jemro",
+      "category": "grammar",
+      "frequency": 700,
+      "labels": ["grammar"],
+      "senses": [
+        {
+          "en": "since; starting from",
+          "pos": "preposition",
+          "examples": [{"am": "ከዛሬ ጀምሮ እሰራለሁ።", "en": "I will work starting today."}],
+          "translations": {"om": "kaasee"}
+        }
+      ]
+    },
+    {
+      "am": "ያስፈልጋል",
+      "tr": "yasfeligal",
+      "category": "grammar",
+      "frequency": 750,
+      "labels": ["core"],
+      "senses": [
+        {
+          "en": "is needed; it is necessary",
+          "pos": "verb",
+          "examples": [{"am": "ተጨማሪ ጊዜ ያስፈልጋል።", "en": "More time is needed."}],
+          "translations": {"om": "barbaachisa"}
+        }
+      ]
+    },
+    {
+      "am": "ምንም",
+      "tr": "minim",
+      "category": "grammar",
+      "frequency": 1050,
+      "labels": ["core", "grammar"],
+      "senses": [
+        {
+          "en": "nothing; anything (with a negative verb)",
+          "pos": "pronoun",
+          "examples": [{"am": "ምንም አልተገኘም።", "en": "Nothing was found."}],
+          "translations": {"om": "homaa"}
+        }
+      ]
+    },
+    {
+      "am": "አሁንም",
+      "tr": "ahunm",
+      "category": "grammar",
+      "frequency": 700,
+      "labels": ["grammar"],
+      "senses": [
+        {
+          "en": "still; even now",
+          "pos": "adverb",
+          "examples": [{"am": "አሁንም እየጠበቀኝ ነው።", "en": "He is still waiting for me."}],
+          "translations": {"om": "ammas"}
+        }
+      ]
+    },
+    {
+      "am": "ከዚህ",
+      "tr": "kezih",
+      "category": "grammar",
+      "frequency": 800,
+      "labels": ["grammar"],
+      "senses": [
+        {
+          "en": "from this; from here; hence",
+          "pos": "phrase",
+          "examples": [{"am": "ከዚህ በፊት ሰምተሃል?", "en": "Have you heard this before? (to a man)"}]
+        }
+      ]
+    },
+    {
+      "am": "በተመለከተ",
+      "tr": "betemelekete",
+      "category": "grammar",
+      "frequency": 650,
+      "labels": ["grammar"],
+      "senses": [
+        {
+          "en": "regarding; concerning; with respect to",
+          "pos": "preposition",
+          "examples": [{"am": "በትምህርት በተመለከተ ጥያቄ አለኝ።", "en": "I have a question regarding education."}]
+        }
+      ]
+    },
+    {
+      "am": "በኩል",
+      "tr": "bekul",
+      "category": "grammar",
+      "frequency": 700,
+      "labels": ["grammar"],
+      "senses": [
+        {
+          "en": "side; direction; through; via",
+          "pos": "noun",
+          "examples": [{"am": "በዚህ በኩል ይምጡ።", "en": "Come this way."}]
+        }
+      ]
+    }
+  ]
+}
