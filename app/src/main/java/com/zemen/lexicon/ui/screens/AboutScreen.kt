@@ -268,7 +268,7 @@ fun AboutScreen(vm: AppViewModel, onBack: () -> Unit) {
                     }
                     Spacer(Modifier.width(12.dp))
                     Column {
-                        Text("Biniyam Gelebo", style = MaterialTheme.typography.titleMedium)
+                        Text("Binyiam Gelebo", style = MaterialTheme.typography.titleMedium)
                         Text(
                             "Developer · Zemen Dictionary",
                             style = MaterialTheme.typography.bodySmall,

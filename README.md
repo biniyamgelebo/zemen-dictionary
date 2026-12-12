@@ -121,6 +121,6 @@ projects.
 
 ## Credits
 
-Built by **Biniyam Gelebo**.
+Built by **Binyiam Gelebo**.
 - Email: biniamgelebo@gmail.com
 - Phone: 0963132597
