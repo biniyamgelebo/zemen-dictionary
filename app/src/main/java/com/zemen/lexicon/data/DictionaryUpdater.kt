@@ -13,9 +13,9 @@ import java.net.URL
  */
 object DictionaryUpdater {
 
-    const val REPO_URL = "https://github.com/BinyiamGelebo/zemen-dictionary"
+    const val REPO_URL = "https://github.com/biniyamgelebo/zemen-dictionary"
     const val RAW_DICTIONARY_URL =
-        "https://raw.githubusercontent.com/BinyiamGelebo/zemen-dictionary/main/app/src/main/assets/dictionary.json"
+        "https://raw.githubusercontent.com/biniyamgelebo/zemen-dictionary/main/app/src/main/assets/dictionary.json"
 
     /** File name of the downloaded dictionary inside [Context.getFilesDir]. */
     const val UPDATED_FILE = "dictionary_update.json"
