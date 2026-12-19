@@ -17,6 +17,8 @@ object OnlineLookup {
     const val SOURCE = "Wiktionary (online)"
 
     private const val BASE = "https://en.wiktionary.org/w/index.php"
+    /** Wiktionary pages are far smaller; refuse anything absurd. */
+    private const val MAX_PAGE_BYTES = 4 * 1024 * 1024
 
     fun lookup(query: String, amharic: Boolean): List<Found> {
         val wikitext = fetch(query) ?: return emptyList()
@@ -36,7 +38,17 @@ object OnlineLookup {
         connection.setRequestProperty("User-Agent", "ZemenLexicon/1.0 (Android Amharic-English dictionary)")
         try {
             if (connection.responseCode in 200..299) {
-                connection.inputStream.bufferedReader(Charsets.UTF_8).use { it.readText() }
+                connection.inputStream.use { stream ->
+                    val out = java.io.ByteArrayOutputStream()
+                    val buffer = ByteArray(32 * 1024)
+                    while (true) {
+                        val read = stream.read(buffer)
+                        if (read < 0) break
+                        out.write(buffer, 0, read)
+                        if (out.size() > MAX_PAGE_BYTES) return null
+                    }
+                    out.toString("UTF-8")
+                }
             } else null
         } finally {
             connection.disconnect()

@@ -20,6 +20,9 @@ object DictionaryUpdater {
     /** File name of the downloaded dictionary inside [Context.getFilesDir]. */
     const val UPDATED_FILE = "dictionary_update.json"
 
+    /** The real dictionary is ~7 MB; anything far bigger is refused. */
+    const val MAX_DICTIONARY_BYTES = 30 * 1024 * 1024
+
     sealed interface Result {
         data object UpToDate : Result
         data class Updated(val version: String, val count: Int) : Result
@@ -34,7 +37,7 @@ object DictionaryUpdater {
 
     /** Cheap sanity check so a GitHub error page never replaces the dictionary. */
     fun isValidDictionary(text: String): Boolean =
-        text.length > 100_000 &&
+        text.length in 100_001..MAX_DICTIONARY_BYTES &&
             text.trimStart().startsWith("{") &&
             text.contains("\"entries\"") &&
             count(text) > 1000
@@ -58,7 +61,17 @@ object DictionaryUpdater {
             when (connection.responseCode) {
                 304 -> Result.UpToDate
                 200 -> {
-                    val text = connection.inputStream.bufferedReader(Charsets.UTF_8).use { it.readText() }
+                    val text = connection.inputStream.use { stream ->
+                        val out = java.io.ByteArrayOutputStream()
+                        val buffer = ByteArray(64 * 1024)
+                        while (true) {
+                            val read = stream.read(buffer)
+                            if (read < 0) break
+                            out.write(buffer, 0, read)
+                            if (out.size() > MAX_DICTIONARY_BYTES) return Result.Failed("The download is too large.")
+                        }
+                        out.toString("UTF-8")
+                    }
                     if (!isValidDictionary(text)) {
                         return Result.Failed("The file on GitHub is not a valid dictionary.")
                     }
