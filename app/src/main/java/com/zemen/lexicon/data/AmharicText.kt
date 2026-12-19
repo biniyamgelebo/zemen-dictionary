@@ -58,14 +58,19 @@ object AmharicText {
     private val VOWELS = setOf('a', 'e', 'i', 'o', 'u', 'ə', 'ä', 'ï', 'ë')
     private val ETHIOPIC_PUNCT = setOf('፡', '።', '፣', '፤', '፥', '፦', '፧', '፨')
 
-    fun normalizeAmharic(input: String): String {
+    fun normalizeAmharic(input: String): String = normalizeEthiopic(input, fold = true)
+
+    /** Same cleanup as [normalizeAmharic] but keeps the spelling as written (no homophone folding). */
+    fun normalizeAmharicRaw(input: String): String = normalizeEthiopic(input, fold = false)
+
+    private fun normalizeEthiopic(input: String, fold: Boolean): String {
         if (input.isBlank()) return ""
         val sb = StringBuilder(input.length)
         var lastSpace = false
         for (raw in input) {
             var ch = raw
             if (ch in ETHIOPIC_PUNCT) ch = ' '
-            ch = FOLD[ch] ?: ch
+            if (fold) ch = FOLD[ch] ?: ch
             if (ch.isWhitespace() || ch == '-' || ch == '–' || ch == '—' || ch == '_') {
                 if (!lastSpace && sb.isNotEmpty()) {
                     sb.append(' ')

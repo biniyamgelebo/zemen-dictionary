@@ -21,7 +21,7 @@ class Prefs(context: Context) {
         set(value) = sp.edit().putBoolean("onboarding_done", value).apply()
 
     var themeMode: String
-        get() = sp.getString("theme_mode", ThemeMode.System.key) ?: ThemeMode.System.key
+        get() = sp.getString("theme_mode", ThemeMode.Light.key) ?: ThemeMode.Light.key
         set(value) = sp.edit().putString("theme_mode", value).apply()
 
     var autoSpeak: Boolean
@@ -35,6 +35,18 @@ class Prefs(context: Context) {
     var speechRate: Float
         get() = sp.getFloat("speech_rate", 0.92f)
         set(value) = sp.edit().putFloat("speech_rate", value).apply()
+
+    var dictionaryEtag: String
+        get() = sp.getString("dictionary_etag", "") ?: ""
+        set(value) = sp.edit().putString("dictionary_etag", value).apply()
+
+    var dictionaryVersion: String
+        get() = sp.getString("dictionary_version", "") ?: ""
+        set(value) = sp.edit().putString("dictionary_version", value).apply()
+
+    var dictionaryCheckedAt: Long
+        get() = sp.getLong("dictionary_checked_at", 0L)
+        set(value) = sp.edit().putLong("dictionary_checked_at", value).apply()
 
     var favorites: Set<String>
         get() = sp.getStringSet("favorites", emptySet())?.toSet() ?: emptySet()

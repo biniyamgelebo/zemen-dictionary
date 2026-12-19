@@ -106,8 +106,8 @@ fun HomeScreen(
     Column(
         modifier = Modifier
             .fillMaxSize()
-            .verticalScroll(rememberScrollState())
             .statusBarsPadding()
+            .verticalScroll(rememberScrollState())
             .padding(horizontal = 20.dp),
     ) {
         Spacer(Modifier.height(14.dp))
@@ -178,7 +178,11 @@ fun HomeScreen(
                 .height(56.dp)
                 .clip(RoundedCornerShape(21.dp))
                 .background(
-                    Brush.linearGradient(listOf(Color.White.copy(alpha = if (ZemenColors.isDark) 0.12f else 0.78f), Color.White.copy(alpha = if (ZemenColors.isDark) 0.04f else 0.45f)))
+                    if (ZemenColors.isDark) {
+                        Brush.linearGradient(listOf(Color.White.copy(alpha = 0.12f), Color.White.copy(alpha = 0.04f)))
+                    } else {
+                        Brush.linearGradient(listOf(Color.White, Color.White))
+                    }
                 )
                 .border(
                     1.dp,
@@ -274,7 +278,8 @@ fun HomeScreen(
                                 Modifier
                                     .size(34.dp)
                                     .clip(RoundedCornerShape(11.dp))
-                                    .background(color.copy(alpha = 0.15f)),
+                                    .background(if (ZemenColors.isDark) color.copy(alpha = 0.15f) else Color.White)
+                                    .border(1.dp, color.copy(alpha = 0.28f), RoundedCornerShape(11.dp)),
                                 contentAlignment = Alignment.Center,
                             ) {
                                 Icon(categoryIcon(category.key), contentDescription = null, tint = color, modifier = Modifier.size(17.dp))

@@ -80,8 +80,8 @@ fun LearnScreen(vm: AppViewModel, onOpenEntry: (Entry) -> Unit) {
     Column(
         modifier = Modifier
             .fillMaxSize()
-            .verticalScroll(rememberScrollState())
             .statusBarsPadding()
+            .verticalScroll(rememberScrollState())
             .padding(horizontal = 20.dp),
     ) {
         Spacer(Modifier.height(16.dp))

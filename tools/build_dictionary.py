@@ -7,8 +7,11 @@ Sources
   (CC BY-SA 4.0 / GFDL; see NOTICE in the app).
 * tools/sources/academy.txt - Academy of Ethiopian Languages science and
   technology terminology, published via admas-net/dictionaries (CC0 1.0).
-* tools/sources/amharic_tigrinya_english.txt - Amharic-Tigrinya-English
-  dictionary, published via admas-net/dictionaries (CC0 1.0).
+* tools/sources/admas_amharic_english.txt - Amharic-English vocabulary from
+  the Admas dictionaries project, published via admas-net/dictionaries
+  (CC0 1.0).
+* tools/sources/professional_terms.txt - professional terminology from the
+  same Admas project (CC0 1.0).
 * tools/curated_*.json - original Zemen editorial content.
 
 The script is deterministic apart from the generated timestamp. It emits
@@ -38,6 +41,9 @@ PAREN_RE = re.compile(r"\s*\([^)]*\)\s*")
 TEMPLATE_RE = re.compile(r"\{\{[^{}]*\}\}")
 BRACKET_RE = re.compile(r"\[[^\]]*\]")
 URL_RE = re.compile(r"https?://\S+")
+# Sources annotate headwords that are really Tigrinya or Oromo words:
+# "ጭንጭራ/ትግሪኛ/", "ሆፊ (ኦሮምኛ)". These are not Amharic entries.
+FOREIGN_HEADWORD_RE = re.compile(r"ትግርኛ|ትግረኛ|ትግሪኛ|ኦሮምኛ")
 
 POS_MAP = {
     "n": "noun",
@@ -295,6 +301,14 @@ def transliterate(headword: str) -> str:
 # variant spellings must be left alone.
 GLOSS_TYPOS = {
     "aboyt": "about",
+    "buckel": "buckle",
+    "corrindale": "Corriedale",
+    "distrurbance": "disturbance",
+    "electomechnical": "electromechanical",
+    "fleld": "field",
+    "plastisity": "plasticity",
+    "polygny": "polygyny",
+    "promtoe": "promote",
     "absstain": "abstain",
     "annualar": "annular",
     "astoid": "mastoid",
@@ -405,124 +419,6 @@ GLOSS_PHRASES = {
 
 TYPO_RE = re.compile(r"\b(" + "|".join(sorted(GLOSS_TYPOS, key=len, reverse=True)) + r")\b", re.IGNORECASE)
 
-# Afaan Oromoo editorial translations for core curated words. No Oromo corpus
-# is bundled with the project, so this is deliberately limited to common,
-# high-confidence vocabulary. Keys are (headword -> exact English sense).
-OROMO_TRANSLATIONS: dict[str, dict[str, str]] = {
-    "ሰላም": {"hello; hi": "akkam", "peace": "nagaa"},
-    "መጣ": {"to come": "dhufa"},
-    "ሄደ": {"to go": "deema"},
-    "ጠጣ": {"to drink": "dhuga"},
-    "በላ": {"to eat": "nyaata"},
-    "ቤት": {"house; home": "mana"},
-    "አዎ": {"yes": "eeyyee"},
-    "እንዴት": {"how": "akkamitti"},
-    "ስራ": {"work; job": "hojii"},
-    "እሺ": {"okay; all right; yes": "tola"},
-    "ምን": {"what": "maal"},
-    "ነገ": {"tomorrow": "boru"},
-    "ዛሬ": {"today": "har'a"},
-    "ትናንት": {"yesterday": "kaleessa"},
-    "ጊዜ": {"time": "yeroo"},
-    "ውሃ": {"water": "bishaan"},
-    "ስልክ": {"telephone; phone": "bilbila"},
-    "አማርኛ": {"Amharic (language)": "Amaariffa"},
-    "መንገድ": {"road; way; route": "karaa"},
-    "መጽሐፍ": {"book": "kitaaba"},
-    "ጻፈ": {"to write": "barreessa"},
-    "አነበበ": {"to read": "dubbisa"},
-    "ተናገረ": {"to speak; to talk": "dubbata"},
-    "ተማረ": {"to learn; to study": "barata"},
-    "አስተማረ": {"to teach; to instruct": "barsiisa"},
-    "ፈለገ": {"to want; to look for": "barbaada"},
-    "ሰራ": {"to make; to do; to work": "hojjeta"},
-    "አመሰገነ": {"to thank": "galateeffata"},
-    "ትልቅ": {"big; large; great": "guddaa"},
-    "ችግር": {"problem; difficulty; trouble": "rakkoo"},
-    "አባት": {"father": "abbaa"},
-    "የት": {"where": "eessa"},
-    "ደስታ": {"happiness; joy; delight": "gammachuu"},
-    "ሀሳብ": {"idea; thought; opinion": "yaada"},
-    "ብዙ": {"many; much; a lot": "baay'ee"},
-    "ተማሪ": {"student": "barataa"},
-    "አስተማሪ": {"teacher": "barsiisaa"},
-    "እኛ": {"we; us": "nuti"},
-    "ጥያቄ": {"question; request; inquiry": "gaaffii"},
-    "ቃል": {"word": "jecha"},
-    "እውነት": {"truth; reality": "dhugaa"},
-    "ደህና ሁን": {"goodbye; stay well (to a man)": "nagaatti"},
-    "መረጃ": {"information; data": "odeeffannoo"},
-    "ቋንቋ": {"language": "afaan"},
-    "ተስፋ": {"hope; expectation": "abdii"},
-    "ትንሽ": {"small; little": "xiqqaa"},
-    "እባክህ": {"please (to a man)": "maaloo"},
-    "እንኳን ደህና መጣህ": {"welcome (to a man)": "baga nagaan dhufte"},
-    "ይቅርታ": {"sorry; forgiveness; excuse me": "dhiifama"},
-    "መቼ": {"when": "yoom"},
-    "እነሱ": {"they; them": "isaan"},
-    "ቀላል": {"easy; simple": "salphaa"},
-    "ከባድ": {"difficult; hard": "rakkisaa"},
-    "ጥቂት": {"few; little; a bit": "muraasa"},
-    "ውድ": {"expensive; dear": "qaali'aa"},
-    "ፈጣን": {"fast; quick": "saffisaa"},
-    "ሙቅ": {"hot (to the touch); warm": "ho'aa"},
-    "ቀዝቃዛ": {"cold; cool": "qorraa"},
-    "ቆንጆ": {"beautiful; pretty; handsome": "bareedaa"},
-    "ስህተት": {"error; mistake": "dogoggora"},
-    "ስኬት": {"success; achievement": "milkaa'ina"},
-    "ውድቀት": {"failure; collapse": "kufaatii"},
-    "ለውጥ": {"change; transformation": "jijjiirama"},
-    "እድገት": {"growth; progress; development": "guddina"},
-    "ፍትህ": {"justice": "haqa"},
-    "መልስ": {"answer; response": "deebii"},
-    "መልእክት": {"message": "ergaa"},
-    "ስሜት": {"feeling; emotion; sense": "miira"},
-    "ጓደኛ": {"friend": "hiriyaa"},
-    "ጥሩ": {"good; fine; nice": "gaarii"},
-    "መጥፎ": {"bad; evil": "badaa"},
-    "ችሎታ": {"ability; skill; capacity": "dandeettii"},
-    "አሮጌ": {"old (of things); worn": "moofaa"},
-    "ታሪክ": {"history": "seenaa", "story": "seenaa"},
-    "አዲስ": {"new; fresh": "haaraa"},
-    "ገንዘብ": {"money": "maallaqa", "currency": "maallaqa"},
-    "ፍቅር": {"love": "jaalala"},
-    "ገበያ": {"market; marketplace": "gabaa"},
-    "ቡና": {"coffee": "buna"},
-    "ትምህርት": {"education; learning": "barnoota"},
-    "እናት": {"mother": "haadha"},
-    "ልጅ": {"child": "daa'ima"},
-    "ትምህርት ቤት": {"school": "mana barumsaa"},
-    "አመሰግናለሁ": {"thank you; I thank you": "galatoomi"},
-    "ቤተሰብ": {"family": "maatii"},
-    "ማን": {"who": "eenyu"},
-    "ምግብ": {"food": "nyaata", "meal": "nyaata"},
-    "አንተ": {"you (singular, to a man)": "ati"},
-    "አንቺ": {"you (singular, to a woman)": "atii"},
-    "እናንተ": {"you (plural)": "isin"},
-    "እኔ": {"I; me": "ani"},
-    "ማህበራዊ ሚዲያ": {"social media": "miidiyaa hawaasaa"},
-    "ኢንተርኔት": {"internet": "inteernetii"},
-    "ኮምፒውተር": {"computer": "kompiitara"},
-    "ፎቶ": {"photo; photograph": "suuraa"},
-    "ቪዲዮ": {"video": "viidiyoo"},
-    "ፕሮግራም": {"program; programme": "sagantaa"},
-    "መለያ": {"account; identifier; username": "herrega"},
-    "ስክሪን": {"screen": "agarsiisa"},
-    "ኢሜይል": {"email": "imeelii"},
-    "ማስታወሻ": {"note; reminder; memo": "yaadannoo"},
-    "ማሳያ": {"display; screen; monitor": "agarsiisa"},
-    "ዲጂታል": {"digital": "dijitaala"},
-    "ሊንክ": {"link (computing)": "liinkii"},
-    "ባትሪ": {"battery": "baatirii"},
-    "ዳታ": {"data": "daataa"},
-    "ድረ-ገጽ": {"website; web page": "weebsaayitii"},
-    "መተግበሪያ": {"application; app (software)": "appilikeeshinii"},
-    "የይለፍ ቃል": {"password": "jecha icciitii"},
-    "ተንቀሳቃሽ ስልክ": {"mobile phone; cell phone": "bilbila socho'aa"},
-    "ስማርት ስልክ": {"smartphone": "bilbila ismaartii"},
-}
-
-
 def fix_typos(text: str) -> str:
     for wrong, right in GLOSS_PHRASES.items():
         text = re.sub(re.escape(wrong), right, text, flags=re.IGNORECASE)
@@ -545,7 +441,7 @@ def clean_text(value: str | None, limit: int = 400) -> str:
     text = text.replace("(by surface analysis,", "(")
     text = text.replace("[Term?]", "")
     text = text.replace("  ", " ")
-    text = WS_RE.sub(" ", text).strip(" ;,.")
+    text = WS_RE.sub(" ", text).strip(" ;,.\"'")
     text = fix_typos(text)
     return text[:limit].strip()
 
@@ -559,9 +455,22 @@ def clean_headword(value: str) -> str:
         return ""
     if any(x in text for x in ("<", ">", "{", "}", "http", "=", "|")):
         return ""
+    # The Ethiopic word separator is an old-style space: መልካም፡ልደት -> መልካም ልደት.
+    text = text.replace("፡", " ")
     # Remove parentheses and their contents from the headword itself.
     text = PAREN_RE.sub(" ", text)
-    text = text.strip(" \t፣፤፥፦:;,.?!-")
+    # The sources also contain unbalanced leftovers like "መስመት (እንደ ...".
+    if "(" in text:
+        text = text[: text.index("(")]
+    if ")" in text:
+        text = text[text.rindex(")") + 1:]
+    text = WS_RE.sub(" ", text).strip()
+    # Slash-separated segments are editorial annotations or alternate
+    # spellings ("/የ/ ምት ሾክ", "ሀበላ /ትግርኛ/"): keep the first meaningful one.
+    if "/" in text:
+        segments = [s.strip() for s in text.split("/") if GEEZ_RE.search(s) and len(s.strip()) > 1]
+        text = segments[0] if segments else text.replace("/", " ")
+    text = text.strip(" \t፣፤፥፦:;,.?!-()[]")
     if not text or len(text) > 80:
         return ""
     if len(text.split()) > 9:
@@ -571,10 +480,41 @@ def clean_headword(value: str) -> str:
     return WS_RE.sub(" ", text)
 
 
+ELLIPSIS_RE = re.compile(r"(?:…+|\.{3,})\s*\.*")
+
+
+def clean_ellipsis(gloss: str) -> str:
+    """Repair source artifacts like 'b. ….. Book' or 'mus….. Music'.
+
+    When an abbreviation or word stub sits before the dots, the text after
+    them is the real gloss. Otherwise the dots are just junk in a sentence.
+    """
+    matches = list(ELLIPSIS_RE.finditer(gloss))
+    if not matches:
+        return gloss
+    last = matches[-1]
+    prefix = gloss[: last.start()].strip()
+    suffix = gloss[last.end():].strip(" .")
+    abbrev = prefix and ("." in prefix or " " not in prefix) and len(prefix) <= 24
+    if suffix and abbrev:
+        if " " in suffix:
+            first, _, rest = suffix.partition(" ")
+            return (first.lower() if rest[:1].islower() else first) + " " + rest
+        return suffix.lower()
+    text = WS_RE.sub(" ", ELLIPSIS_RE.sub(" ", gloss)).strip()
+    text = re.sub(r"\(\s*[^)]*$", "", text).strip(" ,;")
+    return text
+
+
 def clean_gloss(value: str) -> str:
     text = clean_text(value, limit=300)
     text = text.replace("To ", "to ") if text.startswith("To ") else text
-    return text.strip(" .,;:")
+    text = clean_ellipsis(text)
+    text = WS_RE.sub(" ", text).strip(" .,;:")
+    # A single letter is not a meaning unless it is a real English word.
+    if len(text) == 1 and text not in ("I", "a", "A"):
+        return ""
+    return text
 
 
 def infer_category(english: str, pos: str = "") -> str:
@@ -631,8 +571,7 @@ def new_entry(am: str) -> dict:
 
 def add_sense(entry: dict, en: str, pos: str, priority: int, source: str,
               labels: list[str] | None = None, gloss: str = "",
-              examples: list[dict] | None = None, order: int | None = None,
-              translations: dict[str, str] | None = None) -> None:
+              examples: list[dict] | None = None, order: int | None = None) -> None:
     en = clean_gloss(en)
     if not en or len(en) > 300:
         return
@@ -645,9 +584,6 @@ def add_sense(entry: dict, en: str, pos: str, priority: int, source: str,
             for lab in labels or []:
                 if lab not in sense.setdefault("labels", []):
                     sense["labels"].append(lab)
-            for code, value in (translations or {}).items():
-                if value:
-                    sense.setdefault("translations", {}).setdefault(code, value)
             return
     sense = {
         "en": en,
@@ -659,9 +595,6 @@ def add_sense(entry: dict, en: str, pos: str, priority: int, source: str,
         "_priority": priority,
         "_order": len(entry["senses"]) if order is None else order,
     }
-    clean_translations = {k: v for k, v in (translations or {}).items() if v}
-    if clean_translations:
-        sense["translations"] = clean_translations
     entry["senses"].append(sense)
 
 
@@ -710,7 +643,6 @@ def load_curated(entries: dict[str, dict]) -> None:
                     labels=sense.get("labels", []),
                     gloss=sense.get("gloss", ""),
                     examples=sense.get("examples", []),
-                    translations=sense.get("translations"),
                 )
             add_source(entry, "Zemen Editorial")
             entry["_category_locked"] = True
@@ -784,6 +716,8 @@ def load_academy(entries: dict[str, dict]) -> None:
         english, symbol, amharic = parts[0].strip(), parts[1].strip(), parts[2].strip()
         if english.lower() == "english":
             continue
+        if FOREIGN_HEADWORD_RE.search(amharic):
+            continue
         am = clean_headword(amharic)
         if not am or not english:
             continue
@@ -804,18 +738,18 @@ def load_academy(entries: dict[str, dict]) -> None:
 
 
 def load_ate(entries: dict[str, dict]) -> None:
-    path = SOURCES / "amharic_tigrinya_english.txt"
+    path = SOURCES / "admas_amharic_english.txt"
     if not path.exists():
         return
     for line in path.read_text(encoding="utf-8-sig").splitlines():
         parts = line.split("\t")
         if len(parts) < 4:
             continue
-        english, pos_raw, tigrinya_raw, amharic = parts[0].strip(), parts[1].strip(), parts[2].strip(), parts[3].strip()
+        english, pos_raw, amharic = parts[0].strip(), parts[1].strip(), parts[3].strip()
         if not english or not amharic or english in ("እንግሊዘኛ", "English"):
             continue
-        tigrinya = WS_RE.sub(" ", tigrinya_raw).strip(" ;,.")
-        translations = {"ti": tigrinya} if tigrinya and GEEZ_RE.search(tigrinya) else None
+        if FOREIGN_HEADWORD_RE.search(amharic):
+            continue
         pos = POS_MAP.get(pos_raw.split(".")[0].strip(), "phrase")
         candidates = re.split(r"[፣,/]", amharic)
         for candidate in candidates:
@@ -825,16 +759,45 @@ def load_ate(entries: dict[str, dict]) -> None:
             if len(am) > 60 or len(am.split()) > 6:
                 continue
             entry = entries.setdefault(am, new_entry(am))
-            add_source(entry, "Admas Amharic–Tigrinya–English (CC0)")
+            add_source(entry, "Admas Amharic–English (CC0)")
             add_sense(
                 entry, english, pos, 20,
-                "Admas Amharic–Tigrinya–English (CC0)",
+                "Admas Amharic–English (CC0)",
                 labels=["colloquial"] if pos_raw in ("in.ar", "iv") else [],
-                translations=translations,
             )
             entry["frequency"] = max(entry["frequency"], 30)
             if entry["category"] == "everyday" and not entry.get("_category_locked"):
                 entry["category"] = infer_category(english, pos)
+
+
+def load_professional_terms(entries: dict[str, dict]) -> None:
+    path = SOURCES / "professional_terms.txt"
+    if not path.exists():
+        return
+    for line in path.read_text(encoding="utf-8-sig").splitlines():
+        parts = [part.strip() for part in line.split("\t") if part.strip()]
+        if len(parts) < 2:
+            continue
+        english = re.sub(r"\s+", " ", parts[0]).strip(" -–")
+        amharic = parts[-1]
+        if not english or not GEEZ_RE.search(amharic) or LATIN_RE.search(amharic):
+            continue
+        if FOREIGN_HEADWORD_RE.search(amharic):
+            continue
+        for candidate in re.split(r"[፣,/፤]", amharic):
+            am = clean_headword(candidate)
+            if not am or len(am) > 60 or len(am.split()) > 6:
+                continue
+            entry = entries.setdefault(am, new_entry(am))
+            add_source(entry, "Admas Professional Terms (CC0)")
+            add_sense(
+                entry, english, "technical term", 25,
+                "Admas Professional Terms (CC0)",
+                labels=["technical"],
+            )
+            entry["frequency"] = max(entry["frequency"], 40)
+            if entry["category"] == "everyday" and not entry.get("_category_locked"):
+                entry["category"] = infer_category(english)
 
 
 # ---------------------------------------------------------------------------
@@ -844,8 +807,8 @@ def load_ate(entries: dict[str, dict]) -> None:
 # ("alternative spelling of ሐምሌ", "plural of ማን"). Those are useful metadata,
 # not English meanings, so resolve them to the target headword's real gloss and
 # move the relationship into the entry's variants/forms. Admas has a handful of
-# rows where the English column actually contains Tigrinya; those senses are
-# dropped rather than shown as English. Every remaining gloss must contain
+# rows where the English column actually contains Ethiopic text; those senses
+# are dropped rather than shown as English. Every remaining gloss must contain
 # Latin script and no Ethiopic script.
 # ---------------------------------------------------------------------------
 
@@ -1194,14 +1157,27 @@ def finalize(entries: dict[str, dict]) -> dict:
                     continue
                 extras.append(sense)
             deduped = curated + extras[:3]
+        # Gloss polish: drop part-of-speech leftovers ("time (n)"), normalise
+        # sentence casing, and remove near-duplicate meanings ("time, period of
+        # time" adds nothing once "time" is listed).
+        polished: list[dict] = []
+        kept_glosses: list[str] = []
         for sense in deduped:
-            om = OROMO_TRANSLATIONS.get(am, {}).get(sense["en"])
-            if om:
-                sense.setdefault("translations", {})["om"] = om
-            if sense.get("translations"):
-                sense["translations"] = {k: v for k, v in sense["translations"].items() if v}
-            else:
-                sense.pop("translations", None)
+            en = sense["en"].strip()
+            en = re.sub(r"\s*\((?:n|v|adj|adv|vt|vi|pl)\)\s*$", "", en, flags=re.IGNORECASE)
+            first = en.split(" ")[0] if en else ""
+            if en and sense["pos"] not in ("proper noun", "symbol") and en[0].isupper() \
+                    and not first.isupper() and first not in ("I", "OK"):
+                en = en[0].lower() + en[1:]
+            if not en:
+                continue
+            low = en.lower()
+            if any(low == k or low.startswith(k + ",") or low.startswith(k + " (") for k in kept_glosses):
+                continue
+            kept_glosses.append(low)
+            sense["en"] = en
+            polished.append(sense)
+        deduped = polished
         entry["senses"] = deduped
         if not entry["tr"]:
             entry["tr"] = transliterate(am)
@@ -1225,6 +1201,16 @@ def finalize(entries: dict[str, dict]) -> dict:
         entry["id"] = "am_" + hashlib.sha1(am.encode("utf-8")).hexdigest()[:10]
         entry["tr"] = entry["tr"].strip() or transliterate(am)
         entry["am"] = am
+        # Drop empty optional fields: the app supplies defaults, and a leaner
+        # file opens faster on the phone.
+        for key in ("note", "etymology", "ipa", "labels", "variants", "forms",
+                    "idioms", "derived", "seeAlso"):
+            if not entry.get(key):
+                entry.pop(key, None)
+        for sense in entry["senses"]:
+            for key in ("gloss", "labels", "examples"):
+                if not sense.get(key):
+                    sense.pop(key, None)
         out.append(entry)
         category_counts[entry["category"]] = category_counts.get(entry["category"], 0) + 1
         for source in entry["sources"]:
@@ -1263,6 +1249,7 @@ def main() -> None:
     load_wiktionary(entries)
     load_academy(entries)
     load_ate(entries)
+    load_professional_terms(entries)
     meta = finalize(entries)
     output = ASSETS / "dictionary.json"
     output.write_text(json.dumps(meta, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")

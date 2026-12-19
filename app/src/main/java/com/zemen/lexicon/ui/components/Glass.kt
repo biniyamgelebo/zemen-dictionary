@@ -182,11 +182,8 @@ fun GlassCard(
             tint.copy(alpha = alpha + 0.02f),
         )
     } else {
-        listOf(
-            Color.White.copy(alpha = 0.88f),
-            tint.copy(alpha = (alpha * 0.55f).coerceAtLeast(0.025f)),
-            Color.White.copy(alpha = 0.80f),
-        )
+        // Light theme is pure white: structure comes from the border and shadow.
+        listOf(Color.White, Color.White, Color.White)
     }
     val borderColors = if (dark) {
         listOf(
@@ -286,7 +283,7 @@ fun GlassIconButton(
                 } else if (ZemenColors.isDark) {
                     Brush.linearGradient(listOf(Color.White.copy(alpha = 0.10f), Color.White.copy(alpha = 0.035f)))
                 } else {
-                    Brush.linearGradient(listOf(Color.White.copy(alpha = 0.76f), ZemenColors.GlassFill))
+                    Brush.linearGradient(listOf(Color.White, Color.White))
                 }
             )
             .border(
@@ -345,7 +342,7 @@ fun GlassChip(
 ) {
     Row(
         modifier = modifier
-            .heightIn(min = 44.dp)
+            .heightIn(min = 48.dp)
             .clip(RoundedCornerShape(50))
             .background(
                 if (selected) {
@@ -440,7 +437,7 @@ fun GlassSearchField(
                 if (dark) {
                     Brush.linearGradient(listOf(Color.White.copy(alpha = 0.13f), Color.White.copy(alpha = 0.04f)))
                 } else {
-                    Brush.linearGradient(listOf(Color.White.copy(alpha = 0.88f), Color.White.copy(alpha = 0.62f)))
+                    Brush.linearGradient(listOf(Color.White, Color.White))
                 }
             )
             .border(1.dp, if (dark) Color.White.copy(alpha = 0.22f) else ZemenColors.GlassBorder, RoundedCornerShape(22.dp))

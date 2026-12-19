@@ -28,6 +28,7 @@ import androidx.compose.material.icons.outlined.Bookmark
 import androidx.compose.material.icons.outlined.BookmarkBorder
 import androidx.compose.material.icons.outlined.ChevronRight
 import androidx.compose.material.icons.outlined.Close
+import androidx.compose.material.icons.outlined.CloudDownload
 import androidx.compose.material.icons.outlined.History
 import androidx.compose.material.icons.outlined.Search
 import androidx.compose.material.icons.outlined.TrendingUp
@@ -63,6 +64,7 @@ import com.zemen.lexicon.data.Entry
 import com.zemen.lexicon.ui.categoryColor
 import com.zemen.lexicon.ui.categoryIcon
 import com.zemen.lexicon.ui.categoryLabel
+import com.zemen.lexicon.ui.components.AccentButton
 import com.zemen.lexicon.ui.components.GlassCard
 import com.zemen.lexicon.ui.components.GlassChip
 import com.zemen.lexicon.ui.components.GlassIconButton
@@ -306,6 +308,23 @@ fun SearchScreen(
                                 }
                             }
                         }
+                        if (vm.isOnline()) {
+                            Spacer(Modifier.height(22.dp))
+                            AccentButton(
+                                text = if (ui.onlineSearching) "Searching Wiktionary…" else "Search Wiktionary online",
+                                onClick = { if (!ui.onlineSearching) vm.searchOnline() },
+                                icon = Icons.Outlined.CloudDownload,
+                            )
+                        }
+                        ui.onlineMessage?.let { message ->
+                            Spacer(Modifier.height(10.dp))
+                            Text(
+                                message,
+                                style = MaterialTheme.typography.bodySmall,
+                                color = ZemenColors.TextSecondary,
+                                modifier = Modifier.padding(horizontal = 32.dp),
+                            )
+                        }
                     }
                 }
             } else {
@@ -324,7 +343,7 @@ fun SearchScreen(
                         }
                     }
                     items(ui.results, key = { it.id }) { entry ->
-                        SearchResultRow(entry, vm, onOpenEntry)
+                        SearchResultRow(entry, vm, onOpenEntry, query = ui.query, modifier = Modifier.animateItem())
                         Spacer(Modifier.height(9.dp))
                     }
                 }
@@ -334,11 +353,34 @@ fun SearchScreen(
 }
 
 @Composable
-fun SearchResultRow(entry: Entry, vm: AppViewModel, onOpenEntry: (Entry) -> Unit) {
+fun SearchResultRow(entry: Entry, vm: AppViewModel, onOpenEntry: (Entry) -> Unit, query: String = "", modifier: Modifier = Modifier) {
     val accent = categoryColor(entry.category)
     val favorite = vm.isFavorite(entry.id)
+    // Show the sense that actually matched the query, not just the first sense:
+    // searching "peace" must show ሰላም · peace, not ሰላም · hello; hi.
+    val shown = remember(entry.id, query) {
+        val q = query.trim().lowercase()
+        if (q.isEmpty()) {
+            entry.primary
+        } else {
+            fun meanings(en: String) = en.lowercase()
+                .replace(Regex("\\([^)]*\\)"), " ")
+                .split(';', ',')
+                .map { it.trim().replace(Regex("\\s+"), " ") }
+                .filter { it.isNotEmpty() }
+            val words = q.split(' ').filter { it.length > 1 }
+            // Prefer a sense that contains the query as a whole meaning
+            // ("house" inside "house; home"), then fall back to a substring.
+            entry.senses.firstOrNull { sense ->
+                meanings(sense.en).any { it == q || it.removePrefix("to ") == q }
+            } ?: entry.senses.firstOrNull { sense ->
+                val en = sense.en.lowercase()
+                en.contains(q) || (words.isNotEmpty() && words.all { en.contains(it) })
+            } ?: entry.primary
+        }
+    }
     GlassCard(
-        modifier = Modifier.fillMaxWidth(),
+        modifier = modifier.fillMaxWidth(),
         shape = RoundedCornerShape(22.dp),
         contentPadding = PaddingValues(16.dp),
         onClick = { onOpenEntry(entry) },
@@ -365,17 +407,21 @@ fun SearchResultRow(entry: Entry, vm: AppViewModel, onOpenEntry: (Entry) -> Unit
                         Spacer(Modifier.width(7.dp))
                         Tag("core", color = ZemenColors.Mint)
                     }
+                    if (entry.sources.any { it.contains("online", ignoreCase = true) }) {
+                        Spacer(Modifier.width(7.dp))
+                        Tag("online", color = ZemenColors.Aqua)
+                    }
                 }
                 Spacer(Modifier.height(5.dp))
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Text(
-                        entry.pos,
+                        shown?.pos ?: entry.pos,
                         style = MaterialTheme.typography.labelSmall.copy(fontSize = 11.sp),
                         color = accent,
                     )
                     Spacer(Modifier.width(7.dp))
                     Text(
-                        entry.english,
+                        shown?.en ?: entry.english,
                         style = MaterialTheme.typography.bodyMedium.copy(color = ZemenColors.TextPrimary, fontSize = 14.sp),
                         maxLines = 2,
                         overflow = TextOverflow.Ellipsis,

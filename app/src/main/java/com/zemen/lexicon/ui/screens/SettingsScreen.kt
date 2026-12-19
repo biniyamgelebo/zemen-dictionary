@@ -1,5 +1,7 @@
 package com.zemen.lexicon.ui.screens
 
+import android.content.Intent
+import android.net.Uri
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -26,6 +28,7 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.outlined.ArrowBack
 import androidx.compose.material.icons.outlined.ChevronRight
+import androidx.compose.material.icons.outlined.CloudDownload
 import androidx.compose.material.icons.outlined.DeleteOutline
 import androidx.compose.material.icons.outlined.Info
 import androidx.compose.material.icons.outlined.OpenInNew
@@ -58,6 +61,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.zemen.lexicon.AppViewModel
 import com.zemen.lexicon.BuildConfig
+import com.zemen.lexicon.data.DictionaryUpdater
 import com.zemen.lexicon.data.ThemeMode
 import com.zemen.lexicon.ui.components.GlassCard
 import com.zemen.lexicon.ui.components.GlassChip
@@ -111,6 +115,48 @@ fun SettingsScreen(vm: AppViewModel, onBack: () -> Unit, onAbout: () -> Unit) {
                     ThemeChip("System · ሲስተም", ThemeMode.System, vm)
                     ThemeChip("Light · ብርሃን", ThemeMode.Light, vm)
                     ThemeChip("Dark · ጨለማ", ThemeMode.Dark, vm)
+                }
+            }
+
+            Spacer(Modifier.height(22.dp))
+            SectionCaption("Dictionary · GitHub", Icons.Outlined.CloudDownload)
+            GlassCard(Modifier.fillMaxWidth(), tint = ZemenColors.Aqua, alpha = 0.045f) {
+                Text("Updates from GitHub", style = MaterialTheme.typography.titleMedium.copy(fontSize = 15.sp))
+                Spacer(Modifier.height(3.dp))
+                Text(
+                    "When online, Zemen downloads a newer dictionary from your repository automatically.",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = ZemenColors.TextTertiary,
+                )
+                Spacer(Modifier.height(10.dp))
+                Text(
+                    "${vm.ui.totalEntries} words · version ${vm.repository.version}",
+                    style = MaterialTheme.typography.labelSmall,
+                    color = ZemenColors.Aqua,
+                )
+                Spacer(Modifier.height(12.dp))
+                FlowRow(
+                    horizontalArrangement = Arrangement.spacedBy(8.dp),
+                    verticalArrangement = Arrangement.spacedBy(8.dp),
+                ) {
+                    GlassChip(
+                        if (vm.updatingDictionary) "Checking…" else "Check for updates",
+                        leading = Icons.Outlined.CloudDownload,
+                        accent = ZemenColors.Aqua,
+                        onClick = { if (!vm.updatingDictionary) vm.checkForUpdates() },
+                    )
+                    GlassChip(
+                        "Open GitHub",
+                        leading = Icons.Outlined.OpenInNew,
+                        accent = ZemenColors.Aqua,
+                        onClick = {
+                            context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(DictionaryUpdater.REPO_URL)))
+                        },
+                    )
+                }
+                vm.updateStatus?.let { status ->
+                    Spacer(Modifier.height(10.dp))
+                    Text(status, style = MaterialTheme.typography.bodySmall, color = ZemenColors.TextSecondary)
                 }
             }
 
