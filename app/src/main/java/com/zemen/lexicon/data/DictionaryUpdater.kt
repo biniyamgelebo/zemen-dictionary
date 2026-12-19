@@ -16,6 +16,17 @@ object DictionaryUpdater {
     const val REPO_URL = "https://github.com/biniyamgelebo/zemen-dictionary"
     const val RAW_DICTIONARY_URL =
         "https://raw.githubusercontent.com/biniyamgelebo/zemen-dictionary/main/app/src/main/assets/dictionary.json"
+    const val RAW_SIGNATURE_URL =
+        "https://raw.githubusercontent.com/biniyamgelebo/zemen-dictionary/main/app/src/main/assets/dictionary.json.sig"
+
+    /**
+     * Public half of the dictionary signing key. The private key is kept
+     * offline, so compromising the GitHub account is not enough to publish a
+     * malicious dictionary. Sign after every dictionary rebuild with
+     * tools/sign_dictionary.sh.
+     */
+    const val PUBLIC_KEY_BASE64 =
+        "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEyWC80qRTn4s+wn48PrtLirzJsocFgAIj3Y4kgJj+iNPQTzkWk0EgqzOxWF3jujpuicPB5ES3LSpiEeL1oXC1GA=="
 
     /** File name of the downloaded dictionary inside [Context.getFilesDir]. */
     const val UPDATED_FILE = "dictionary_update.json"
@@ -43,6 +54,47 @@ object DictionaryUpdater {
             count(text) > 1000
 
     /**
+     * True when [signatureBase64] is a valid ECDSA-P256/SHA-256 signature of
+     * [data] by the holder of the dictionary signing key.
+     */
+    @OptIn(kotlin.io.encoding.ExperimentalEncodingApi::class)
+    fun verifySignature(
+        data: ByteArray,
+        signatureBase64: String,
+        publicKeyBase64: String = PUBLIC_KEY_BASE64,
+    ): Boolean = try {
+        val keyBytes = kotlin.io.encoding.Base64.decode(publicKeyBase64)
+        val publicKey = java.security.KeyFactory.getInstance("EC")
+            .generatePublic(java.security.spec.X509EncodedKeySpec(keyBytes))
+        val verifier = java.security.Signature.getInstance("SHA256withECDSA")
+        verifier.initVerify(publicKey)
+        verifier.update(data)
+        verifier.verify(kotlin.io.encoding.Base64.decode(signatureBase64))
+    } catch (t: Throwable) {
+        false
+    }
+
+    private fun fetchSignature(): String? {
+        val connection = try {
+            URL(RAW_SIGNATURE_URL).openConnection() as HttpURLConnection
+        } catch (t: Throwable) {
+            return null
+        }
+        connection.connectTimeout = 10_000
+        connection.readTimeout = 10_000
+        connection.setRequestProperty("User-Agent", "ZemenLexicon/1.0 (Android)")
+        return try {
+            if (connection.responseCode in 200..299) {
+                connection.inputStream.bufferedReader(Charsets.UTF_8).use { it.readText().take(4096) }.trim()
+            } else null
+        } catch (t: Throwable) {
+            null
+        } finally {
+            connection.disconnect()
+        }
+    }
+
+    /**
      * Downloads the dictionary when it changed on GitHub. Uses an ETag so an
      * unchanged file costs one conditional request instead of 7 MB.
      */
@@ -61,7 +113,7 @@ object DictionaryUpdater {
             when (connection.responseCode) {
                 304 -> Result.UpToDate
                 200 -> {
-                    val text = connection.inputStream.use { stream ->
+                    val bytes = connection.inputStream.use { stream ->
                         val out = java.io.ByteArrayOutputStream()
                         val buffer = ByteArray(64 * 1024)
                         while (true) {
@@ -70,8 +122,17 @@ object DictionaryUpdater {
                             out.write(buffer, 0, read)
                             if (out.size() > MAX_DICTIONARY_BYTES) return Result.Failed("The download is too large.")
                         }
-                        out.toString("UTF-8")
+                        out.toByteArray()
                     }
+                    // Only updates signed by the owner of the offline signing
+                    // key are accepted, so a compromised GitHub account cannot
+                    // inject a malicious dictionary.
+                    val signature = fetchSignature()
+                        ?: return Result.Failed("No signature published - refusing the update.")
+                    if (!verifySignature(bytes, signature)) {
+                        return Result.Failed("Signature check failed - refusing the update.")
+                    }
+                    val text = String(bytes, Charsets.UTF_8)
                     if (!isValidDictionary(text)) {
                         return Result.Failed("The file on GitHub is not a valid dictionary.")
                     }

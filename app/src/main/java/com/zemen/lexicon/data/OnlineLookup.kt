@@ -68,6 +68,8 @@ object OnlineLookup {
 
     /** English meanings for an Amharic headword from its Amharic section. */
     fun fromAmharic(wikitext: String, term: String): List<Found> {
+        val safeTerm = term.filter { it in '\u1200'..'\u137F' || it == ' ' || it == '-' }.trim().take(80)
+        if (safeTerm.isEmpty()) return emptyList()
         val section = languageSection(wikitext, "Amharic")
         val meanings = section.lineSequence()
             .filter { it.startsWith("# ") }
@@ -76,10 +78,12 @@ object OnlineLookup {
             .distinct()
             .take(6)
             .toList()
-        return if (meanings.isEmpty()) emptyList() else listOf(Found(term, "", meanings))
+        return if (meanings.isEmpty()) emptyList() else listOf(Found(safeTerm, "", meanings))
     }
 
     private val AM_TRANSLATION = Regex("\\{\\{(?:t\\+?|tt\\+?)\\|am\\|([^}|]+)([^}]*)\\}\\}")
+    /** Online headwords must be plain Amharic script, never markup or control text. */
+    private val HEADWORD_RE = Regex("^[\\u1200-\\u137F \\-]{1,60}$")
 
     /** Amharic translations for an English meaning from the English section. */
     fun fromEnglish(wikitext: String, meaning: String): List<Found> {
@@ -92,8 +96,8 @@ object OnlineLookup {
         val found = LinkedHashMap<String, Pair<String, MutableList<String>>>()
         for (match in AM_TRANSLATION.findAll(wikitext)) {
             val word = match.groupValues[1].trim()
-            if (word.isEmpty() || word.any { it.isDigit() }) continue
-            if (word.none { it in '\u1200'..'\u137F' }) continue
+            if (!HEADWORD_RE.matches(word)) continue
+            if (word.any { it.isDigit() }) continue
             val tr = Regex("tr=([^|}]+)").find(match.groupValues[2])?.groupValues?.get(1)?.trim().orEmpty()
             val existing = found[word]
             if (existing == null) {
@@ -113,6 +117,8 @@ object OnlineLookup {
         t = t.replace(Regex("\\[\\[([^\\]]*)\\]\\]")) { it.groupValues[1] }
         t = t.replace(Regex("''+"), "")
         t = t.replace(Regex("<[^>]+>"), "")
-        return t.replace(Regex("\\s+"), " ").trim()
+        // Untrusted text: drop control characters and cap the length.
+        t = t.filter { it == '\t' || !it.isISOControl() }
+        return t.replace(Regex("\\s+"), " ").trim().take(160)
     }
 }

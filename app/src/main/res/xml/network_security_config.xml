@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- The app only talks HTTPS; refuse cleartext everywhere. -->
+    <base-config cleartextTrafficPermitted="false" />
+</network-security-config>
