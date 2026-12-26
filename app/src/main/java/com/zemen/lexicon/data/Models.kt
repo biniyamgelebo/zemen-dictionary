@@ -12,8 +12,6 @@ data class Sense(
     val gloss: String,
     val examples: List<Example>,
     val source: String,
-    /** Language code ("ti", "om") to translated text. */
-    val translations: Map<String, String> = emptyMap(),
 )
 
 data class Entry(

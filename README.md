@@ -8,8 +8,8 @@ analytics.
 
 ## What is inside
 
-- **20,808 headwords / 26,571 senses** generated from open lexicographic sources plus
-  182 original Zemen entries.
+- **21,983 headwords / 28,111 senses** generated from open lexicographic sources plus
+  197 original Zemen entries.
 - **Forgiving bilingual search** — Fidel homophone folding, variant spellings, alternate
   fidel forms, prefixes/suffixes, fuzzy matching, Latin transliteration, and English
   reverse lookup.
@@ -68,7 +68,8 @@ Source extracts live in `tools/sources/`:
 |---|---|---|
 | English Wiktionary Amharic entries (kaikki.org extract) | `amharic.jsonl` | CC BY-SA 4.0 / GFDL |
 | Academy of Ethiopian Languages glossary (via admas-net/dictionaries) | `academy.txt` | CC0 1.0 |
-| Admas Amharic–Tigrinya–English dictionary | `amharic_tigrinya_english.txt` | CC0 1.0 |
+| Admas Amharic–English dictionary | `admas_amharic_english.txt` | CC0 1.0 |
+| Admas professional terminology | `professional_terms.txt` | CC0 1.0 |
 | Original Zemen content | `curated_core.json`, `curated_modern.json` | original |
 
 Then run:

@@ -24,3 +24,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "Zemen Dictionary"
 include(":app")
+include(":player")

@@ -315,12 +315,6 @@ private fun SenseCard(number: Int, sense: Sense, accent: Color, vm: AppViewModel
             Spacer(Modifier.height(4.dp))
             Text(sense.gloss, style = MaterialTheme.typography.bodySmall.copy(fontStyle = FontStyle.Italic), color = ZemenColors.TextSecondary)
         }
-        if (sense.translations.isNotEmpty()) {
-            Spacer(Modifier.height(8.dp))
-            sense.translations.forEach { (code, value) ->
-                TranslationRow(code, value, accent)
-            }
-        }
         sense.examples.forEach { example ->
             Spacer(Modifier.height(12.dp))
             Box(
@@ -347,33 +341,6 @@ private fun SenseCard(number: Int, sense: Sense, accent: Color, vm: AppViewModel
                 }
             }
         }
-    }
-}
-
-@Composable
-private fun TranslationRow(code: String, value: String, accent: Color) {
-    val name = when (code) {
-        "ti" -> "ትግርኛ"
-        "om" -> "Afaan Oromoo"
-        else -> code.uppercase()
-    }
-    Row(Modifier.padding(top = 3.dp), verticalAlignment = Alignment.CenterVertically) {
-        Text(
-            name,
-            style = MaterialTheme.typography.labelSmall.copy(letterSpacing = 0.4.sp),
-            color = accent,
-            modifier = Modifier.width(82.dp),
-        )
-        Text(
-            value,
-            style = if (code == "ti") {
-                AmharicBody.copy(fontSize = 16.sp, lineHeight = 25.sp)
-            } else {
-                MaterialTheme.typography.bodyMedium
-            },
-            color = ZemenColors.TextPrimary,
-            modifier = Modifier.weight(1f),
-        )
     }
 }
 

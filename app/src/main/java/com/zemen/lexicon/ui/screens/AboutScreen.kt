@@ -75,9 +75,14 @@ fun AboutScreen(vm: AppViewModel, onBack: () -> Unit) {
             "Science and technology terminology from the Academy's published glossary, distributed by the admas-net dictionaries project.",
             "CC0 1.0",
         ),
-        "Admas Amharic–Tigrinya–English (CC0)" to Triple(
-            "Admas Amharic–Tigrinya–English",
-            "General vocabulary from the Admas three-language dictionary, released into the public domain.",
+        "Admas Amharic–English (CC0)" to Triple(
+            "Admas Amharic–English",
+            "General vocabulary from the Admas dictionaries project, released into the public domain.",
+            "CC0 1.0",
+        ),
+        "Admas Professional Terms (CC0)" to Triple(
+            "Admas professional terminology",
+            "Professional and technical terms from the Admas dictionaries project.",
             "CC0 1.0",
         ),
     )

@@ -23,10 +23,11 @@ This file records the provenance and licence terms of that material.
 - Used for: science and technology terminology.
 - Licence: CC0 1.0 Universal (public-domain dedication).
 
-### Admas Amharic–Tigrinya–English dictionary
-- Extract: `tools/sources/amharic_tigrinya_english.txt`, distributed by
+### Admas Amharic–English dictionary and professional terminology
+- Extract: `tools/sources/admas_amharic_english.txt` and
+  `tools/sources/professional_terms.txt`, distributed by
   https://github.com/admas-net/dictionaries
-- Used for: general Amharic vocabulary.
+- Used for: general Amharic vocabulary and professional terminology.
 - Licence: CC0 1.0 Universal (public-domain dedication).
 
 ### Zemen editorial content
